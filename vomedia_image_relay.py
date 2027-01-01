@@ -11,6 +11,19 @@ HF_REPO=os.environ.get('HF_REPO','VoiceOfML/VOMEDIA'); HF_TOKEN=os.environ.get('
 DRY=os.environ.get('DRY_RUN','').lower() in ('1','true','yes','on')
 def log(*a): print(time.strftime('%H:%M:%S'),*a,flush=True)
 S=requests.Session(); S.headers.update({'User-Agent':UA})
+TRUSTED_CAT_RE=re.compile(r'''(?ix)(
+historical|history|old\ (?:maps|photographs|photos|city)|19th-century|20th-century\ photographs|
+18\d\d|19[0-7]\d|
+war|battle|army|soldier|military|revolution|rebellion|uprising|massacre|occupation|invasion|
+republic\ of\ china|qing\ dynasty|ming\ dynasty|yuan\ dynasty|tang\ dynasty|han\ dynasty|song\ dynasty|sui\ dynasty|
+imperial|emperor|empress|dynasty|nationalist|communist|red\ army|eighth\ route|long\ march|yan'an|
+cultural\ revolution|great\ leap\ forward|land\ reform|people's\ commune|
+propaganda|poster|woodcut|caricature|boxer|taiping|opium|treaty|legation|consul|missionar|
+portraits?\ of|people\ of\ the\ qing|politicians\ of\ the\ republic|members\ of\ the\ .*\ plenary|
+mao\ zedong|zhou\ enlai|liu\ shaoqi|lin\ biao|jiang\ qing|peng\ dehuai|zhu\ de|deng\ xiaoping|song\ qingling|sun\ yat|chiang\ kai-shek|yuan\ shikai|pu\ yi|
+photographs?\ from\ the\ .*\ collection|album\ de|carte\ du|china\ in\ the\ (?:18|19)\d0s
+)''')
+
 def api(params):
     params={**params,'format':'json','formatversion':'2'}
     last=None
@@ -99,6 +112,7 @@ def main():
             flush_pending('target batch')
             break
         cat_name=cat['category']; base_dir=cat.get('dst_dir','文艺作品/图片/Commons')
+        trusted_cat=bool(TRUSTED_CAT_RE.search(cat_name))
         per=int(cat.get('limit',20))
         log('CAT',cidx,'/',len(cats),cat_name,'limit',per)
         # category members (files)
@@ -143,7 +157,7 @@ def main():
                 title_yrs=[y for y in _yrs(p.get('title') or '') if 1800<=y<=2029]
                 if title_yrs and any(y>=1977 for y in title_yrs): continue
                 old_re=re.compile(r'(old maps|historical|pd-old|pd-art|pd china|pd-1996|pd us government|pd-us|dpla|gallica|bundesarchiv|wellcome|postcard|library of congress|national archives|army map service|18th-century|19th-century|1900s|1910s|1920s|1930s|1940s|1950s|1960s|1970s|(19[0-7]\d)|black and white photographs of china|chinese civil war|republic of china|cultural revolution|great leap forward|propaganda posters)',re.I)
-                if not (dt_yrs and max(dt_yrs)<=1976) and not old_re.search(blob) and not (title_yrs and max(title_yrs)<=1976):
+                if not (dt_yrs and max(dt_yrs)<=1976) and not old_re.search(blob) and not (title_yrs and max(title_yrs)<=1976) and not trusted_cat:
                     continue
                 chosen.append({'title':p.get('title'),'url':ii.get('url'),'mime':mime,'size':size,'w':w,'h':h,'license':lic,'artist':str((em.get('Artist',{}) or {}).get('value') or '')[:160],'date':str((em.get('DateTimeOriginal',{}) or {}).get('value') or '')[:80]})
             time.sleep(0.15)
