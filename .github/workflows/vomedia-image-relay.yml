@@ -21,6 +21,11 @@ on:
         required: false
         default: false
         type: boolean
+      max_files:
+        description: 'Max uploaded files per shard (0=unlimited)'
+        required: false
+        default: '0'
+        type: string
 permissions:
   contents: read
 jobs:
@@ -44,4 +49,5 @@ jobs:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           HF_REPO: VoiceOfML/VOMEDIA
           DRY_RUN: ${{ inputs.dry_run }}
+          IMG_MAX_FILES: ${{ inputs.max_files }}
         run: python -u vomedia_image_relay.py --manifest "${{ inputs.manifest }}" --shard-index "${{ matrix.shard }}" --shard-count "${{ inputs.shard_count }}"
