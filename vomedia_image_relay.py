@@ -55,26 +55,37 @@ def main():
     tmpdir=Path('/tmp/vomedia_image_relay'); tmpdir.mkdir(exist_ok=True)
     results=[]; okn=failn=skipn=0
     pending=[]; pending_bytes=0
+    BATCH_FILES=int(os.environ.get('IMG_BATCH_FILES','150'))
+    BATCH_BYTES=int(os.environ.get('IMG_BATCH_MB','2000'))*1024*1024
+    existing_names=set()
+    try:
+        for y in api_hf.list_repo_tree(repo_id=HF_REPO,repo_type='dataset',path_in_repo='文艺作品/图片',recursive=True):
+            if y.__class__.__name__=='RepoFile': existing_names.add(os.path.basename(y.path).lower())
+    except Exception as e: log('EXISTING_NAMES_WARN',repr(e)[:150])
+    log('EXISTING_NAMES',len(existing_names))
     def flush_pending(reason):
-        nonlocal pending,pending_bytes,okn,failn
+        nonlocal pending,pending_bytes,okn,failn,existing_names
         while pending:
             b=[]; cb=0
-            while pending and len(b)<80:
+            while pending and len(b)<BATCH_FILES:
                 x=pending[0]
-                if b and cb+x['size']>350*1024*1024: break
+                if b and cb+x['size']>BATCH_BYTES: break
                 pending.pop(0); b.append(x); cb+=x['size']
             pending_bytes=sum(x['size'] for x in pending)
             msg='VOMEDIA 老图像补全: %d files (%s)'%(len(b),reason)
             ok,oid=upload_batch(api_hf,b,msg)
             if ok:
+                szmap={}
+                try:
+                    for i in range(0,len(b),40):
+                        for vi in api_hf.get_paths_info(repo_id=HF_REPO,paths=[x['dst'] for x in b[i:i+40]],repo_type='dataset'):
+                            szmap[vi.path]=getattr(vi,'size',None)
+                except Exception as e: log('POSTCHECK_WARN',repr(e)[:120])
                 for x in b:
-                    rsize=None
-                    try:
-                        vi=api_hf.get_paths_info(repo_id=HF_REPO,paths=[x['dst']],repo_type='dataset')
-                        if vi: rsize=getattr(vi[0],'size',None)
-                    except Exception: pass
+                    rsize=szmap.get(x['dst'])
                     results.append({'title':x['title'],'dst':x['dst'],'status':'uploaded','commit':oid,'remote_size':rsize,'size':x['size'],'category':x['cat'],'source':x['meta']})
                     log('IMG_UPLOADED',x['dst'],'size',x['size'],'remote',rsize)
+                    existing_names.add(os.path.basename(x['dst']).lower())
                     okn+=1
             else:
                 for x in b:
@@ -149,7 +160,8 @@ def main():
         except Exception as e: log('PRECHECK_WARN',repr(e)[:150])
         new_chosen=[]
         for it in chosen:
-            if it['_dst'] in existing:
+            bn=os.path.basename(it['_dst']).lower()
+            if it['_dst'] in existing or bn in existing_names:
                 skipn+=1; results.append({'title':it['title'],'dst':it['_dst'],'status':'skip_exists','category':cat_name})
             else: new_chosen.append(it)
         chosen=new_chosen
@@ -160,7 +172,7 @@ def main():
             fn=safe_name(it['title'],ext); dst=it['_dst']
             local=tmpdir/('%s_%03d.%s'%(hashlib.md5(cat_name.encode()).hexdigest()[:6],idx,ext))
             try:
-                time.sleep(0.7)
+                time.sleep(0.35)
                 last_dl=None
                 for da in range(5):
                     try:
@@ -191,12 +203,12 @@ def main():
                 results.append({'title':it['title'],'dst':dst,'status':'error','error':repr(e)[:200]})
                 try: local.unlink()
                 except Exception: pass
-            time.sleep(0.2)
+            time.sleep(0.05)
         # accumulate across categories and flush in larger cross-category commits
         if ready:
             pending.extend(ready)
             pending_bytes += sum(x['size'] for x in ready)
-        if len(pending)>=80 or pending_bytes>=350*1024*1024:
+        if len(pending)>=BATCH_FILES or pending_bytes>=BATCH_BYTES:
             flush_pending('cross-category batch')
     flush_pending('tail batch')
     summary={'repo':HF_REPO,'ok':okn,'fail':failn,'results':results,'time':time.strftime('%Y-%m-%d %H:%M:%S')}
