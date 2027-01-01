@@ -46,7 +46,7 @@ def upload_batch(api_hf,batch,msg):
             if attempt<7: time.sleep(4+3*attempt+random.random()*2)
     log('UPLOAD_FAIL',msg,repr(last)[:180]); return False,None
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument('--manifest',required=True); ap.add_argument('--shard-index',type=int,default=0); ap.add_argument('--shard-count',type=int,default=1); ap.add_argument('--limit',type=int,default=0)
+    ap=argparse.ArgumentParser(); ap.add_argument('--manifest',required=True); ap.add_argument('--shard-index',type=int,default=0); ap.add_argument('--shard-count',type=int,default=1); ap.add_argument('--limit',type=int,default=0); ap.add_argument('--max-files',type=int,default=int(os.environ.get('IMG_MAX_FILES','0') or 0))
     args=ap.parse_args()
     manifest=json.load(open(args.manifest,encoding='utf-8')); cats=manifest.get('categories',manifest)
     if args.shard_count>1: cats=[c for i,c in enumerate(cats) if i%args.shard_count==args.shard_index]
@@ -95,6 +95,9 @@ def main():
                 try: os.remove(x['local'])
                 except Exception: pass
     for cidx,cat in enumerate(cats,1):
+        if args.max_files and okn+len(pending)>=args.max_files:
+            flush_pending('target batch')
+            break
         cat_name=cat['category']; base_dir=cat.get('dst_dir','文艺作品/图片/Commons')
         per=int(cat.get('limit',20))
         log('CAT',cidx,'/',len(cats),cat_name,'limit',per)
@@ -165,6 +168,9 @@ def main():
                 skipn+=1; results.append({'title':it['title'],'dst':it['_dst'],'status':'skip_exists','category':cat_name})
             else: new_chosen.append(it)
         chosen=new_chosen
+        if args.max_files:
+            rem=max(0,args.max_files-okn-len(pending))
+            if len(chosen)>rem: chosen=chosen[:rem]
         log('CHOSEN',len(chosen),'skip_existing',len(existing))
         ready=[]
         for idx,it in enumerate(chosen,1):
