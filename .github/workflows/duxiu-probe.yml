@@ -1,0 +1,28 @@
+name: Duxiu Torrent Probe
+on:
+  workflow_dispatch:
+    inputs:
+      magnet:
+        required: true
+        default: 'magnet:?xt=urn:btih:ae1033ea55be2b8c900fb9fa7493f51e422e75d8&dn=annas_archive_data__aacid__duxiu_files__20240613T190114Z--20240613T190115Z.torrent&tr=udp://tracker.opentrackr.org:1337/announce'
+      target:
+        required: true
+        default: 'aacid__duxiu_files__20240613T190114Z__SnDdfP2Un7YLSouKhLH2kb'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq aria2
+      - name: Fetch metadata and inspect
+        env:
+          MAGNET: ${{ inputs.magnet }}
+          TARGET: ${{ inputs.target }}
+        run: |
+          mkdir -p /tmp/p
+          aria2c --bt-metadata-only=true --bt-save-metadata=true --seed-time=0 --dir=/tmp/p "$MAGNET" >/tmp/p/aria.log 2>&1 || true
+          python -u duxiu_probe_meta.py

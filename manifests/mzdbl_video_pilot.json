@@ -1,0 +1,21 @@
+{
+ "batch": "mzdbl_video_pilot",
+ "items": [
+  {
+   "title": "现代京剧《审椅子》全剧",
+   "year": "",
+   "bvid": "BV1YT421X7ox",
+   "dst": "音乐/京剧/京剧220 《审椅子》.mp4",
+   "min_sec": 1200,
+   "qn": 64
+  },
+  {
+   "title": "京剧《海港》千难万险也难不倒共产党人",
+   "year": "",
+   "bvid": "BV1q37E6bETU",
+   "dst": "音乐/京剧/京剧125c 《海港》千难万险也难不倒共产党人.mp4",
+   "min_sec": 60,
+   "qn": 64
+  }
+ ]
+}

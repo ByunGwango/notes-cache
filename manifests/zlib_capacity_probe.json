@@ -1,0 +1,176 @@
+{
+ "generated_at": "2026-12-27 12:18:49",
+ "pool": 506,
+ "accounts": [
+  {
+   "acct": "05jfg5vg",
+   "home_code": 200,
+   "home_len": 100251,
+   "quota": [
+    10,
+    10
+   ],
+   "quota_context": "v> <div class=\"caret-scroll\"> <div class=\"caret-scroll__reel\"> <div class=\"caret-scroll__tile\"> <div class=\"caret-scroll__title\"> 10/10 </div> <div class=\"caret-scroll__desc\"> <i class=\"zlibicon-download\"></i> <span>Daily limit</span> ",
+   "links": [
+    "${notification.data?.user?.profile}",
+    "/how-to-donate",
+    "/profile",
+    "/profile#tags",
+    "/profile/52050384/d2f9e9/plans",
+    "/profile/edit",
+    "https://discord.com/invite/raWRQCk3n5",
+    "mailto: support@z-lib.bz"
+   ],
+   "flags": [
+    "Premium",
+    "premium",
+    "donate",
+    "Donate"
+   ]
+  },
+  {
+   "acct": "072upnbriu",
+   "home_code": 200,
+   "home_len": 100574,
+   "quota": [
+    9,
+    10
+   ],
+   "quota_context": "v> <div class=\"caret-scroll\"> <div class=\"caret-scroll__reel\"> <div class=\"caret-scroll__tile\"> <div class=\"caret-scroll__title\"> 9/10 </div> <div class=\"caret-scroll__desc\"> <i class=\"zlibicon-download\"></i> <span>Daily limit</span> ",
+   "links": [
+    "${notification.data?.user?.profile}",
+    "/how-to-donate",
+    "/profile",
+    "/profile#tags",
+    "/profile/52055397/65485e/plans",
+    "/profile/edit",
+    "https://discord.com/invite/raWRQCk3n5",
+    "mailto: support@z-lib.bz"
+   ],
+   "flags": [
+    "Premium",
+    "premium",
+    "donate",
+    "Donate"
+   ]
+  },
+  {
+   "acct": "0m5uu2g2s",
+   "home_code": 200,
+   "home_len": 100872,
+   "quota": [
+    9,
+    10
+   ],
+   "quota_context": "v> <div class=\"caret-scroll\"> <div class=\"caret-scroll__reel\"> <div class=\"caret-scroll__tile\"> <div class=\"caret-scroll__title\"> 9/10 </div> <div class=\"caret-scroll__desc\"> <i class=\"zlibicon-download\"></i> <span>Daily limit</span> ",
+   "links": [
+    "${notification.data?.user?.profile}",
+    "/how-to-donate",
+    "/profile",
+    "/profile#tags",
+    "/profile/52050718/783107/plans",
+    "/profile/edit",
+    "https://discord.com/invite/raWRQCk3n5",
+    "mailto: support@z-lib.bz"
+   ],
+   "flags": [
+    "Premium",
+    "premium",
+    "donate",
+    "Donate"
+   ]
+  }
+ ],
+ "mirrors": [
+  {
+   "base": "https://z-lib.ms",
+   "code": 200,
+   "len": 100251,
+   "quota": [
+    10,
+    10
+   ]
+  },
+  {
+   "base": "https://z-lib.sk",
+   "code": 0,
+   "len": 0,
+   "quota": null
+  },
+  {
+   "base": "https://z-lib.se",
+   "code": 0,
+   "len": 0,
+   "quota": null
+  },
+  {
+   "base": "https://z-lib.io",
+   "code": 0,
+   "len": 0,
+   "quota": null
+  },
+  {
+   "base": "https://z-lib.id",
+   "code": 0,
+   "len": 0,
+   "quota": null
+  }
+ ],
+ "anonymous": {
+  "query": "广东党史资料",
+  "search_code": 200,
+  "cards": 51,
+  "pdf_cards": [
+   {
+    "hash": "x0lkbNwjLW",
+    "dl": "/dl/G9lvK0drn6",
+    "ext": "pdf",
+    "size": "10.63 MB",
+    "year": "1983",
+    "title": "广东党史资料-第1辑"
+   },
+   {
+    "hash": "K03KOWvY0g",
+    "dl": "/dl/N9KgQZdE9J",
+    "ext": "pdf",
+    "size": "12.25 MB",
+    "year": "1984",
+    "title": "广东党史资料-第2辑"
+   },
+   {
+    "hash": "qL4BGav87w",
+    "dl": "/dl/e9ebKyNkY8",
+    "ext": "pdf",
+    "size": "11.77 MB",
+    "year": "1985",
+    "title": "广东党史资料-第5辑"
+   },
+   {
+    "hash": "JLnloKz57k",
+    "dl": "/dl/O9GGrwEV9b",
+    "ext": "pdf",
+    "size": "13.43 MB",
+    "year": "1984",
+    "title": "广东党史资料-第3辑"
+   },
+   {
+    "hash": "O0Z8A6gG9j",
+    "dl": "/dl/OYWp2VXgnl",
+    "ext": "pdf",
+    "size": "11.11 MB",
+    "year": "1986",
+    "title": "广东党史资料-第7辑"
+   }
+  ],
+  "chosen": {
+   "title": "广东党史资料-第1辑",
+   "hash": "x0lkbNwjLW",
+   "dl": "/dl/G9lvK0drn6"
+  },
+  "download_code": 200,
+  "download_size": 52698,
+  "head_pdf": false,
+  "head_snippet": "<!DOCTYPE html>\n<html lang=\"en\" class=\" \">\n<head>\n    <meta name",
+  "body_text": " window.offlinePageDisabled = false; if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) { document.querySelector(\"html\").className = \"dark\" } window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => { document.querySelector('html').className = e.matches ? 'dark' : 'light'; }); navigator.sayswho = (function () { var ua = navigator.userAgent, tem, M = ua.match(/(opera|chrome|safari|firefox|msie|trident(?=\\/))\\/?\\s*(\\d+)/i) || []; if (/trident/i.test(M[1])) { tem = /\\brv[ :]+(\\d+)/g.exec(ua) || []; return 'IE ' + (tem[1] || ''); } if (M[1] === 'Chrome') { tem = ua.match(/\\b(OPR|Edge)\\/(\\d+)/); if (tem != null) return tem.slice(1).join(' ').replace('OPR', 'Opera'); } M = M[2] ? [M[1], M[2]] : [navigator.appName, navigator.appVersion, '-"
+ }
+}

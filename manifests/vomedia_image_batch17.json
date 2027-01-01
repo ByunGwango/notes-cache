@@ -1,0 +1,301 @@
+{
+ "batch": "vomedia_image_batch17",
+ "year_filter": 1976,
+ "categories": [
+  {
+   "category": "Category:1949 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1950 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1951 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1952 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1953 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1954 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1955 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1956 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1957 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1958 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1959 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1960 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1961 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1962 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1963 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1964 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1965 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1966 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1967 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1968 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1969 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1970 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1971 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1972 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1973 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1974 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1975 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1976 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Historical photographs of Nanjing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Wuhan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Guangzhou",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Chengdu",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Xi'an",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Hangzhou",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Suzhou",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Qingdao",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Dalian",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Harbin",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Shenyang",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Changsha",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Kunming",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Guilin",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Xiamen",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Fuzhou",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Ningbo",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Wuxi",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Jinan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Zhengzhou",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Taiyuan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Lanzhou",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Urumqi",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Lhasa",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Hong Kong Island",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Kowloon",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:China in the 1940s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 150
+  },
+  {
+   "category": "Category:China in the 1930s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 150
+  },
+  {
+   "category": "Category:China in the 1920s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 120
+  },
+  {
+   "category": "Category:China in the 1910s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 120
+  },
+  {
+   "category": "Category:China in the 1900s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 120
+  }
+ ]
+}

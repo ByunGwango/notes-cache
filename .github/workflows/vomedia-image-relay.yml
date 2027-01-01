@@ -1,0 +1,47 @@
+name: VOMEDIA Image Relay
+on:
+  workflow_dispatch:
+    inputs:
+      manifest:
+        description: 'Image manifest path in repo'
+        required: true
+        default: 'manifests/vomedia_image_batch1.json'
+      shard_list:
+        description: 'JSON category shard list'
+        required: false
+        default: '[0]'
+        type: string
+      shard_count:
+        description: 'Total category shards'
+        required: false
+        default: '1'
+        type: string
+      dry_run:
+        description: 'Download + verify only'
+        required: false
+        default: false
+        type: boolean
+permissions:
+  contents: read
+jobs:
+  relay:
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: ${{ fromJSON(inputs.shard_list) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps
+        run: python -m pip install -q --upgrade pip huggingface_hub requests
+      - name: Run image relay
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_REPO: VoiceOfML/VOMEDIA
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: python -u vomedia_image_relay.py --manifest "${{ inputs.manifest }}" --shard-index "${{ matrix.shard }}" --shard-count "${{ inputs.shard_count }}"

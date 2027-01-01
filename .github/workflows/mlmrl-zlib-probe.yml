@@ -1,0 +1,55 @@
+name: MLMRL Zlib Probe
+
+on:
+  workflow_dispatch:
+    inputs:
+      pages:
+        description: 'Pages per query'
+        required: false
+        default: '2'
+        type: string
+      per_cat:
+        description: 'Queries per category (0=all)'
+        required: false
+        default: '4'
+        type: string
+      out:
+        description: 'Output manifest path'
+        required: false
+        default: 'manifests/mlmrl_zlib_probe.json'
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps
+        run: |
+          python -m pip install -q --upgrade pip
+          python -m pip install -q huggingface_hub requests pynacl
+      - name: Run MLMRL z-lib topic probe
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          PAGES: ${{ inputs.pages }}
+          PER_CAT: ${{ inputs.per_cat }}
+          OUT: ${{ inputs.out }}
+        run: |
+          python -u mlmrl_zlib_probe.py --pages "$PAGES" --per-cat "$PER_CAT" --out "$OUT"
+      - name: Upload probe result
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          OUT: ${{ inputs.out }}
+        run: |
+          if [ -f "$OUT" ]; then
+            python gh_put_state.py "$OUT" "MLMRL z-lib topic probe" || true
+          fi

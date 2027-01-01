@@ -1,0 +1,60 @@
+name: BT Speed Probe
+
+on:
+  workflow_dispatch:
+    inputs:
+      seconds:
+        description: 'Per-torrent observation seconds'
+        required: false
+        default: '25'
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  bt-probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Checkout (scripts only)
+        uses: actions/checkout@v4
+
+      - name: Install aria2
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq aria2
+
+      - name: Run torrent probes
+        env:
+          SECONDS_PER_TORRENT: ${{ inputs.seconds }}
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, time, re, shutil
+          secs = int(os.environ.get('SECONDS_PER_TORRENT', '25') or 25)
+          items = json.load(open('manifests/bt_magnets.json'))
+          base = '/tmp/btprobe'
+          shutil.rmtree(base, ignore_errors=True)
+          os.makedirs(base, exist_ok=True)
+          for item in items:
+              name = item['name']
+              d = os.path.join(base, name)
+              os.makedirs(d, exist_ok=True)
+              log = os.path.join(base, name + '.log')
+              cmd = [
+                  'timeout', str(secs + 15) + 's', 'aria2c',
+                  '--enable-dht=true', '--bt-enable-lpd=true',
+                  '--bt-stop-timeout=' + str(secs),
+                  '--summary-interval=5', '--console-log-level=notice',
+                  '--max-overall-download-limit=10M', '--file-allocation=none',
+                  '--seed-time=0', '--dir=' + d, item['magnet'],
+              ]
+              t0 = time.time()
+              with open(log, 'w') as f:
+                  subprocess.run(cmd, stdout=f, stderr=subprocess.STDOUT)
+              txt = open(log, errors='ignore').read()
+              print('=== PROBE', name, 'seeders_meta', item.get('seeders'), 'seconds', round(time.time()-t0,1), '===')
+              keep = [ln for ln in txt.splitlines() if any(k in ln for k in ('CN:', 'DL:', 'SD:', 'avg speed', 'ERROR', 'error', 'Tracker', 'tracker', 'peer'))]
+              print('\n'.join(keep[-40:]))
+              shutil.rmtree(d, ignore_errors=True)
+          PY

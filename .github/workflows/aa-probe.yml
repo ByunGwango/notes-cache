@@ -1,0 +1,23 @@
+name: AA Direct Probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Probe AA and IA
+        run: |
+          set -x
+          for u in \
+            'https://annas-archive.gd/md5/2c4d6e280301cca13cd9186872f2aece' \
+            'https://annas-archive.gd/search?q=%E6%95%B0%E5%AD%A6%E5%9C%A8%E5%B7%A5%E5%86%9C%E4%B8%9A%E7%94%9F%E4%BA%A7%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8' \
+            'https://annas-archive.gd/dyn/torrents/duxiu_files' \
+            'https://archive.org/advancedsearch.php?q=%22SnDdfP2Un7YLSouKhLH2kb%22&fl%5B%5D=identifier&output=json' \
+            'https://archive.org/advancedsearch.php?q=%222c4d6e280301cca13cd9186872f2aece%22&fl%5B%5D=identifier&output=json' ; do
+            echo "=== $u ==="
+            curl -4 -L -sS --max-time 20 -A 'Mozilla/5.0' -w '\nHTTP:%{http_code} SIZE:%{size_download}\n' "$u" | head -c 1200
+            echo
+          done

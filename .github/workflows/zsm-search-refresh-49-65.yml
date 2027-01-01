@@ -1,0 +1,94 @@
+name: ZSM Search Refresh 1949-1965
+run-name: ZSM Search Refresh 1949-1965
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  search:
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        include:
+          - { id: '1949-1954', vol: '1949-1954', slot: 0 }
+          - { id: '1955', vol: '1955', slot: 1 }
+          - { id: '1956', vol: '1956', slot: 2 }
+          - { id: '1957', vol: '1957', slot: 3 }
+          - { id: '1958', vol: '1958', slot: 4 }
+          - { id: '1959a', vol: '1959上', slot: 5 }
+          - { id: '1959b', vol: '1959下', slot: 6 }
+          - { id: '1960', vol: '1960', slot: 7 }
+          - { id: '1961', vol: '1961', slot: 8 }
+          - { id: '1962', vol: '1962', slot: 9 }
+          - { id: '1963', vol: '1963', slot: 10 }
+          - { id: '1964', vol: '1964', slot: 11 }
+          - { id: '1965', vol: '1965', slot: 12 }
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps
+        run: |
+          python -m pip install -q --upgrade pip
+          python -m pip install -q pynacl
+      - name: Run remote refresh search
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python -u zsm_search_worker.py \
+            --tasks state/zsm_search/tasks_refresh49.json.gz \
+            --volume "${{ matrix.vol }}" \
+            --out "/tmp/zsm_refresh49_${{ matrix.id }}.jsonl.gz" \
+            --workers 8 \
+            --pool-shards 13 \
+            --pool-shard ${{ matrix.slot }}
+      - name: Upload refresh artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: zsm-refresh49-${{ matrix.id }}
+          path: /tmp/zsm_refresh49_${{ matrix.id }}.jsonl.gz
+          if-no-files-found: error
+          retention-days: 30
+  publish:
+    needs: search
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            gh_put_state.py
+      - name: Download refresh artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: zsm-refresh49-*
+          path: artifacts
+          merge-multiple: true
+      - name: Publish refresh results to relay state
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p state/zsm_search_results
+          shopt -s nullglob
+          n=0
+          for f in artifacts/zsm_refresh49_*.jsonl.gz; do
+            base=$(basename "$f")
+            out="refresh49_${base#zsm_refresh49_}"
+            cp "$f" "state/zsm_search_results/$out"
+            python gh_put_state.py "state/zsm_search_results/$out" "zsm refresh49 search $out"
+            n=$((n+1))
+          done
+          echo "published $n refresh49 files"

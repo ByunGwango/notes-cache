@@ -1,0 +1,43 @@
+name: Zlib Read Codes
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'optional tag'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: zlib-read-codes
+  cancel-in-progress: false
+
+jobs:
+  read-codes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install deps
+        run: python -m pip install -q pynacl
+
+      - name: Read z-lib codes from IMAP
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python -u zlib_read_codes.py --out state/hybrid_codes_enc.txt
+
+      - name: Upload encrypted codes
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python gh_put_state.py state/hybrid_codes_enc.txt "hybrid z-lib mail codes"

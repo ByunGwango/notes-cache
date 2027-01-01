@@ -1,0 +1,45 @@
+name: Zlib Torrent Probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download Z-Library tree indexes
+        run: |
+          set -e
+          mkdir -p /tmp/zl_trees
+          curl -4 -sS -L --retry 3 --max-time 900 \
+            -o /tmp/tree-zlib1.zip \
+            'https://github.com/GeorgeBin/AZLibrary/releases/download/zlib1/tree-zlib1%2Bpy.zip'
+          curl -4 -sS -L --retry 3 --max-time 900 \
+            -o /tmp/tree-zlib2.zip \
+            'https://github.com/GeorgeBin/AZLibrary/releases/download/zlib2/tree-zlib2.zip'
+          ls -lh /tmp/tree-zlib1.zip /tmp/tree-zlib2.zip
+          unzip -q -o /tmp/tree-zlib1.zip -d /tmp/zl_trees
+          unzip -q -o /tmp/tree-zlib2.zip -d /tmp/zl_trees
+          find /tmp/zl_trees -name '*.txt' | wc -l
+
+      - name: Match current missing queues
+        run: |
+          python -u zl_torrent_probe.py \
+            --tree-root /tmp/zl_trees \
+            --queues queues/vomebook_gap.json queues/teachers_lun.json queues/gpcr.json \
+            --out manifests/zl_torrent_probe.json
+
+      - name: Upload probe result
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f manifests/zl_torrent_probe.json ]; then
+            python gh_put_state.py manifests/zl_torrent_probe.json "Z-Library torrent coverage probe" || true
+          fi

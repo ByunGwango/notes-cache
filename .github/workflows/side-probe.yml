@@ -1,0 +1,28 @@
+name: Side Probe Duxiu
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Disk
+        run: |
+          df -h / /tmp
+          free -h
+          nproc
+      - name: Install aria2
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq aria2
+      - name: Probe AA + torrent meta
+        run: |
+          for h in annas-archive.gl annas-archive.li annas-archive.gs annas-archive.org annas-archive.se annas-archive.pk; do
+            echo "== $h =="
+            curl -4 -sS -L --max-time 12 -A 'Mozilla/5.0' -o /tmp/h.html -w 'home http=%{http_code} size=%{size_download}\n' "https://$h/" || true
+            head -c 100 /tmp/h.html 2>/dev/null | tr '\n' ' '; echo
+          done
+      - name: Get duxiu_records torrent metadata
+        run: |
+          mkdir -p /tmp/tm && cd /tmp/tm
+          timeout 90s aria2c --bt-metadata-only=true --bt-save-metadata=true --follow-torrent=false --seed-time=0 --file-allocation=none --console-log-level=notice 'magnet:?xt=urn:btih:55b6c0e07afc4b385a1d22c76afcb2873b3327ff&dn=annas_archive_meta__aacid__duxiu_records__20240130T000000Z--20251102T000000Z.jsonl.seekable.zst.torrent&tr=udp://tracker.opentrackr.org:1337/announce' || true
+          ls -lh /tmp/tm

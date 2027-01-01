@@ -1,0 +1,50 @@
+{
+ "batch": "vomedia_image_batch1",
+ "categories": [
+  {
+   "category": "Category:Historical images of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 25
+  },
+  {
+   "category": "Category:Black and white photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/黑白照片",
+   "limit": 25
+  },
+  {
+   "category": "Category:Chinese Civil War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/中国内战",
+   "limit": 20
+  },
+  {
+   "category": "Category:1950s in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/1950年代",
+   "limit": 20
+  },
+  {
+   "category": "Category:1960s in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/1960年代",
+   "limit": 20
+  },
+  {
+   "category": "Category:1970s in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/1970年代",
+   "limit": 20
+  },
+  {
+   "category": "Category:Propaganda posters of China",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 25
+  },
+  {
+   "category": "Category:Chinese propaganda posters",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 25
+  },
+  {
+   "category": "Category:Maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 15
+  }
+ ]
+}

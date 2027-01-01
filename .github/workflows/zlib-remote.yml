@@ -1,0 +1,106 @@
+name: Zlib Remote Worker
+run-name: "Zlib ${{ inputs.state_tag }} | ${{ inputs.queue }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      queue:
+        description: 'Queue JSON path in repo'
+        required: true
+        default: 'queues/vomebook_canary.json'
+      repo:
+        description: 'Target HF dataset repo'
+        required: true
+        default: 'VoiceOfML/VOMEBOOK'
+      limit:
+        description: 'Max actual download/upload attempts per shard'
+        required: false
+        default: '1'
+        type: string
+      dry_run:
+        description: 'Search + download + verify only; do not upload to HF'
+        required: false
+        default: false
+        type: boolean
+      shard_list:
+        description: 'JSON list of shard indexes, e.g. [0,1,2]'
+        required: false
+        default: '[0]'
+        type: string
+      shard_count:
+        description: 'Total queue shards'
+        required: false
+        default: '1'
+        type: string
+      state_tag:
+        description: 'State file prefix under state/zlib_shards/'
+        required: false
+        default: 'zlib'
+        type: string
+      account_buckets:
+        description: 'Account pool bucket count'
+        required: false
+        default: '1'
+        type: string
+      account_offset:
+        description: 'Account bucket offset for shard 0'
+        required: false
+        default: '0'
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  zlib-remote:
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        shard: ${{ fromJSON(inputs.shard_list) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install deps
+        run: |
+          python -m pip install -q --upgrade pip
+          python -m pip install -q pypdf huggingface_hub requests pypinyin pynacl
+
+      - name: Run z-lib remote worker
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_REPO: ${{ inputs.repo }}
+          HF_BATCH_FILES: '25'
+          HF_BATCH_MB: '800'
+          LIMIT: ${{ inputs.limit }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          SHARD_INDEX: ${{ matrix.shard }}
+          SHARD_COUNT: ${{ inputs.shard_count }}
+          ACCOUNT_BUCKETS: ${{ inputs.account_buckets }}
+          ACCOUNT_OFFSET: ${{ inputs.account_offset }}
+          STATE_TAG: ${{ inputs.state_tag }}
+        run: |
+          ACCOUNT_REM=$(( ACCOUNT_OFFSET + SHARD_INDEX ))
+          python -u zlib_remote_worker.py \
+            --queue "${{ inputs.queue }}" \
+            --repo "${{ inputs.repo }}" \
+            --state "state/zlib_shards/${STATE_TAG}_${SHARD_INDEX}.json" \
+            --limit "${{ inputs.limit }}" \
+            --shards "$SHARD_COUNT" \
+            --shard-index "$SHARD_INDEX" \
+            --account-buckets "$ACCOUNT_BUCKETS" \
+            --account-rem "$ACCOUNT_REM"
+
+      - name: Upload shard state
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          STATE_PATH: state/zlib_shards/${{ inputs.state_tag }}_${{ matrix.shard }}.json
+        run: python gh_put_state.py "$STATE_PATH" "zlib shard state ${{ inputs.state_tag }} ${{ matrix.shard }}"

@@ -1,0 +1,90 @@
+{
+ "generated_at": "2026-12-28 19:23:38",
+ "source": "canary subset of mlmrl_hub.json (max_year=2019)",
+ "items": [
+  {
+   "key": "mlmrl-Q0BXMpyG9b",
+   "hash": "Q0BXMpyG9b",
+   "title": "马克思主义政治经济学概论",
+   "year": "2016",
+   "size": "23.24 MB",
+   "dl": "/dl/J9RLWdkQng",
+   "ext": "pdf",
+   "category": "马克思主义与左翼理论",
+   "query": "马克思主义",
+   "dst": "书刊/马哲/马克思主义政治经济学概论（2016）.pdf"
+  },
+  {
+   "key": "mlmrl-p7WB65xn0A",
+   "hash": "p7WB65xn0A",
+   "title": "当代马克思主义政治经济学十五讲",
+   "year": "2016",
+   "size": "4.66 MB",
+   "dl": "/dl/lmEPpWgynO",
+   "ext": "epub",
+   "category": "马克思主义与左翼理论",
+   "query": "马克思主义",
+   "dst": "书刊/马哲/当代马克思主义政治经济学十五讲（2016）.epub"
+  },
+  {
+   "key": "mlmrl-40Yzl8ww7E",
+   "hash": "40Yzl8ww7E",
+   "title": "马克思主义发展史",
+   "year": "2013",
+   "size": "177.32 MB",
+   "dl": "/dl/MngbaAqqYW",
+   "ext": "pdf",
+   "category": "马克思主义与左翼理论",
+   "query": "马克思主义",
+   "dst": "书刊/马哲/马克思主义发展史（2013）.pdf"
+  },
+  {
+   "key": "mlmrl-80vzpK3j0N",
+   "hash": "80vzpK3j0N",
+   "title": "马克思主义与社会科学方法论",
+   "year": "2012",
+   "size": "7.80 MB",
+   "dl": "/dl/gn8rXPQ19v",
+   "ext": "pdf",
+   "category": "马克思主义与左翼理论",
+   "query": "马克思主义",
+   "dst": "书刊/马哲/马克思主义与社会科学方法论（2012）.pdf"
+  },
+  {
+   "key": "mlmrl-JLgVYrrO9K",
+   "hash": "JLgVYrrO9K",
+   "title": "马克思主义中国化史第二卷19491976",
+   "year": "",
+   "size": "125.48 MB",
+   "dl": "/dl/BnBKZAAWml",
+   "ext": "pdf",
+   "category": "马克思主义与左翼理论",
+   "query": "马克思主义",
+   "dst": "书刊/马哲/马克思主义中国化史第二卷19491976.pdf"
+  },
+  {
+   "key": "mlmrl-dLR4avko71",
+   "hash": "dLR4avko71",
+   "title": "马克思主义经典著作选读修订本",
+   "year": "2018",
+   "size": "68.63 MB",
+   "dl": "/dl/L9OEL7ZPnq",
+   "ext": "pdf",
+   "category": "马克思主义与左翼理论",
+   "query": "马克思主义",
+   "dst": "书刊/马哲/马克思主义经典著作选读修订本（2018）.pdf"
+  },
+  {
+   "key": "mlmrl-x0lkkprwLW",
+   "hash": "x0lkkprwLW",
+   "title": "俄语原文六卷本苏联共产党历史ИСТОРИЯ-КОММУНИСТИЧЕСКОЙ-ПАРТИИ-СОВЕТСКОГО-СОЮЗА第一卷Том-1",
+   "year": "1964",
+   "size": "8.98 MB",
+   "dl": "/dl/G9lvvl5dn6",
+   "ext": "djvu",
+   "category": "苏联东欧研究",
+   "query": "苏联共产党",
+   "dst": "书刊/政治/俄语原文六卷本苏联共产党历史ИСТОРИЯ-КОММУНИСТИЧЕСКОЙ-ПАРТИИ-СОВЕТСКОГО-СОЮЗА第一卷Том-1（1964）.djvu"
+  }
+ ]
+}

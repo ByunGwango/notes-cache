@@ -1,0 +1,53 @@
+name: VOMEBOOK IA/Anna Relay
+
+on:
+  workflow_dispatch:
+    inputs:
+      manifest:
+        description: 'Manifest path in repo (IA/Anna targets)'
+        required: true
+        default: 'manifests/pilot.json'
+      dry_run:
+        description: 'Download + verify only; do not upload to HF'
+        required: false
+        default: false
+        type: boolean
+      max_items:
+        description: 'Max items to process this run'
+        required: false
+        default: '20'
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vomebook-relay
+  cancel-in-progress: false
+
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - name: Checkout (scripts only)
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install -q --upgrade pip
+          python -m pip install -q huggingface_hub pypdf requests pypinyin
+
+      - name: Run relay
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_REPO: VoiceOfML/VOMEBOOK
+          DRY_RUN: ${{ inputs.dry_run }}
+          MAX_ITEMS: ${{ inputs.max_items }}
+        run: |
+          python relay.py --manifest "${{ inputs.manifest }}"

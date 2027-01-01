@@ -1,0 +1,55 @@
+name: Duxiu GPCR Parallel 12 Shards
+run-name: "Duxiu GPCR parallel 12 shards"
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: duxiu-gpcr-parallel
+  cancel-in-progress: false
+
+jobs:
+  shard:
+    strategy:
+      fail-fast: false
+      max-parallel: 12
+      matrix:
+        shard: ['00','01','02','03','04','05','06','07','08','09','10','11']
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq aria2
+          python -m pip install -q --upgrade pip
+          python -m pip install -q huggingface_hub pymupdf rapidocr_onnxruntime numpy pillow
+      - name: Run Duxiu shard ${{ matrix.shard }}
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_ENDPOINT: https://huggingface.co
+          HF_HUB_DISABLE_XET: '1'
+        run: |
+          python -u duxiu_gpcr_worker.py \
+            --manifest "manifests/duxiu_gpcr_shard_${{ matrix.shard }}.json" \
+            --state "state/duxiu_gpcr_shard_${{ matrix.shard }}.json" \
+            --peer-timeout 240 \
+            --retry-rounds 1
+      - name: Upload shard state
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          STATE_PATH: state/duxiu_gpcr_shard_${{ matrix.shard }}.json
+        run: |
+          if [ -f "$STATE_PATH" ]; then
+            python gh_put_state.py "$STATE_PATH" "duxiu gpcr shard ${{ matrix.shard }} state"
+          else
+            echo "NO_STATE_FILE"
+          fi

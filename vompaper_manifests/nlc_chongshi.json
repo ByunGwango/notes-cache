@@ -1,0 +1,17 @@
+{
+ "label": "NLC民国报纸：崇实报 第1-2卷",
+ "items": [
+  {
+   "id": "NLC_NLC511_004031012020078_9267_1_pdf",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/NLC511-004031012020078-9267_%E5%B4%87%E5%AF%A6%E5%A0%B1_%E7%AC%AC1%E5%8D%B7.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size": 29947248,
+   "dst": "崇实报/崇实报 第1卷.pdf"
+  },
+  {
+   "id": "NLC_NLC511_004031012020078_6688_2_pdf",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/NLC511-004031012020078-6688_%E5%B4%87%E5%AF%A6%E5%A0%B1_%E7%AC%AC2%E5%8D%B7.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size": 24064711,
+   "dst": "崇实报/崇实报 第2卷.pdf"
+  }
+ ]
+}

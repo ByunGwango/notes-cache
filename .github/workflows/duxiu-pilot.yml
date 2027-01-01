@@ -1,0 +1,90 @@
+name: Duxiu Pilot
+run-name: "Duxiu pilot ${{ inputs.ss }} ${{ inputs.title }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      magnet:
+        description: 'Torrent magnet for the duxiu_files data chunk'
+        required: true
+        default: 'magnet:?xt=urn:btih:ae1033ea55be2b8c900fb9fa7493f51e422e75d8&dn=annas_archive_data__aacid__duxiu_files__20240613T190114Z--20240613T190115Z.torrent&tr=udp://tracker.opentrackr.org:1337/announce'
+      ss:
+        description: 'SSID'
+        required: true
+        default: '10236842'
+      title:
+        description: 'Title'
+        required: false
+        default: '数学在工农业生产中的应用 第2集'
+      aacid:
+        description: 'aacid'
+        required: true
+        default: 'aacid__duxiu_files__20240613T190114Z__SnDdfP2Un7YLSouKhLH2kb'
+      orig_md5:
+        description: 'catalog/original md5'
+        required: true
+        default: '174e6d477dc712bdfefe8088fb81e16a'
+      file_md5:
+        description: 'duxiu_files md5'
+        required: false
+        default: '2c4d6e280301cca13cd9186872f2aece'
+      file_size:
+        description: 'duxiu_files filesize'
+        required: false
+        default: '2186783'
+      catalog_size:
+        description: 'catalog filesize'
+        required: false
+        default: '4662403'
+      upload_repo:
+        description: 'HF dataset repo for pilot PDF'
+        required: false
+        default: 'VoiceOfML/duxiu-pilot'
+      upload_path:
+        description: 'HF destination path'
+        required: false
+        default: 'duxiu_pilot/10236842.pdf'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: duxiu-pilot
+  cancel-in-progress: false
+
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq aria2 p7zip-full djvulibre-bin
+          python -m pip install -q --upgrade pip
+          python -m pip install -q huggingface_hub pyzipper pymupdf pillow img2pdf pikepdf tqdm wasmtime rarfile
+      - name: Clone converters
+        run: |
+          rm -rf /tmp/pdg2pdf-python /tmp/pdg-zip-to-pdf
+          git clone --depth 1 https://github.com/windilt/pdg2pdf-python.git /tmp/pdg2pdf-python || echo WINDILT_CLONE_FAIL
+          git clone --depth 1 https://github.com/weixiaokuan123/pdg-zip-to-pdf.git /tmp/pdg-zip-to-pdf || echo PURE_CLONE_FAIL
+          ls -la /tmp/pdg2pdf-python /tmp/pdg-zip-to-pdf 2>/dev/null || true
+      - name: Run pilot
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python -u duxiu_pilot_worker.py \
+            --magnet "${{ inputs.magnet }}" \
+            --ss "${{ inputs.ss }}" \
+            --title "${{ inputs.title }}" \
+            --aacid "${{ inputs.aacid }}" \
+            --orig-md5 "${{ inputs.orig_md5 }}" \
+            --file-md5 "${{ inputs.file_md5 }}" \
+            --file-size "${{ inputs.file_size }}" \
+            --catalog-size "${{ inputs.catalog_size }}" \
+            --upload-repo "${{ inputs.upload_repo }}" \
+            --upload-path "${{ inputs.upload_path }}"

@@ -1,0 +1,56 @@
+{
+ "batch": "vomedia_image_batch8",
+ "year_filter": 1976,
+ "categories": [
+  {
+   "category": "Category:Cultural Revolution",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 400
+  },
+  {
+   "category": "Category:1950s in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 400
+  },
+  {
+   "category": "Category:1960s in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 400
+  },
+  {
+   "category": "Category:1970s in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 400
+  },
+  {
+   "category": "Category:Great Leap Forward",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 300
+  },
+  {
+   "category": "Category:Old maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 800
+  },
+  {
+   "category": "Category:19th-century maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 400
+  },
+  {
+   "category": "Category:20th-century maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 400
+  },
+  {
+   "category": "Category:Second Sino-Japanese War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 300
+  },
+  {
+   "category": "Category:Photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 300
+  }
+ ]
+}

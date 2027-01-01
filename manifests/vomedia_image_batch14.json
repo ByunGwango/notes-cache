@@ -1,0 +1,186 @@
+{
+ "batch": "vomedia_image_batch14",
+ "year_filter": 1976,
+ "categories": [
+  {
+   "category": "Category:Historical images of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 1000
+  },
+  {
+   "category": "Category:Black and white photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/黑白照片",
+   "limit": 1000
+  },
+  {
+   "category": "Category:Chinese Civil War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/中国内战",
+   "limit": 1000
+  },
+  {
+   "category": "Category:Historical photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 1000
+  },
+  {
+   "category": "Category:Frank and Frances Carpenter Collection black and white photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:19th-century black and white photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/黑白照片",
+   "limit": 800
+  },
+  {
+   "category": "Category:20th-century photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Sepia photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:China in the 1950s by city",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Events in Beijing in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Events in Shanghai in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Heilongjiang in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Harbin in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Jiangsu in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Xinjiang in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Shaanxi in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Henan in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Street scenes in Shanghai in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Events in Hong Kong in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1950s architecture in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1950s stamps of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1950s establishments in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1950s works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Guangdong in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Xinjiang in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Henan in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Shanghai in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Tianjin in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1960s architecture in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1960s stamps of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1960s newspapers of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1960s documents of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1960s books from China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Street scenes in Shanghai in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Events in Shanghai in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1960s works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  }
+ ]
+}

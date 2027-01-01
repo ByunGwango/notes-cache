@@ -1,0 +1,96 @@
+name: GPCR Remote Audit
+run-name: "Audit ${{ inputs.state_tag }} | ${{ inputs.repo }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      repo:
+        description: 'Target HF dataset repo'
+        required: true
+        default: 'VoiceOfML/GPCREducation'
+      limit:
+        description: 'Max PDFs to audit per shard in this run'
+        required: false
+        default: '50'
+        type: string
+      workers:
+        description: 'OCR worker processes per shard'
+        required: false
+        default: '2'
+        type: string
+      no_ocr:
+        description: 'Disable OCR (text layer / metadata only)'
+        required: false
+        default: false
+        type: boolean
+      shard_list:
+        description: 'JSON list of shard indexes, e.g. [0,1,2,3]'
+        required: false
+        default: '[0]'
+        type: string
+      shard_count:
+        description: 'Total audit shards'
+        required: false
+        default: '1'
+        type: string
+      state_tag:
+        description: 'Audit state prefix under state/audit_shards/'
+        required: false
+        default: 'audit'
+        type: string
+      base_state:
+        description: 'Legacy single audit state path'
+        required: false
+        default: 'state/gpcr_remote_audit.jsonl.gz'
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  remote-audit:
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: ${{ fromJSON(inputs.shard_list) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install deps
+        run: |
+          python -m pip install -q --upgrade pip
+          python -m pip install -q pymupdf rapidocr_onnxruntime numpy pillow
+
+      - name: Run remote audit
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_ENDPOINT_AUDIT: https://huggingface.co
+          SHARD_INDEX: ${{ matrix.shard }}
+          SHARD_COUNT: ${{ inputs.shard_count }}
+          STATE_TAG: ${{ inputs.state_tag }}
+        run: |
+          python -u gp_remote_audit.py \
+            --repo "${{ inputs.repo }}" \
+            --state "state/audit_shards/${STATE_TAG}_${SHARD_INDEX}.jsonl.gz" \
+            --base-state "${{ inputs.base_state }}" \
+            --baseline state/gpcr_audit_baseline.json.gz \
+            --limit "${{ inputs.limit }}" \
+            --workers "${{ inputs.workers }}" \
+            --shards "$SHARD_COUNT" \
+            --shard-index "$SHARD_INDEX" \
+            ${{ inputs.no_ocr && '--no-ocr' || '' }}
+
+      - name: Upload audit shard state
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          STATE_PATH: state/audit_shards/${{ inputs.state_tag }}_${{ matrix.shard }}.jsonl.gz
+        run: python gh_put_state.py "$STATE_PATH" "audit shard state ${{ inputs.state_tag }} ${{ matrix.shard }}"

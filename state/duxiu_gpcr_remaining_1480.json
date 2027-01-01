@@ -1,0 +1,40 @@
+{
+ "records": {
+  "14198926": {
+   "status": "error",
+   "error": "partial download incomplete 0/21921",
+   "title": "人体解剖学  试用教材",
+   "t": 1798397437.0527363
+  },
+  "13232382": {
+   "status": "error",
+   "error": "partial download incomplete 0/21921",
+   "title": "写作常识  函授教材",
+   "t": 1798397437.0527394
+  },
+  "13136041": {
+   "status": "error",
+   "error": "partial download incomplete 0/21921",
+   "title": "经济学大纲",
+   "t": 1798397437.0527406
+  },
+  "11011412": {
+   "status": "error",
+   "error": "partial download incomplete 0/21921",
+   "title": "工业企业管理讲义  初稿",
+   "t": 1798397437.0527415
+  },
+  "11071165": {
+   "status": "error",
+   "error": "partial download incomplete 0/21921",
+   "title": "北京市小学图画教学参考资料  下",
+   "t": 1798397437.052743
+  },
+  "11516353": {
+   "status": "error",
+   "error": "partial download incomplete 0/21921",
+   "title": "电流表、电压表、功率表检定规程 试用本 JJG124-71",
+   "t": 1798397437.052744
+  }
+ }
+}

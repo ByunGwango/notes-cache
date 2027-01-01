@@ -1,0 +1,166 @@
+{
+ "records": {
+  "11999502": {
+   "status": "error",
+   "error": "partial missing_blocks=722",
+   "title": "靖江革命斗争史：靖西片及江工委资料选  上",
+   "t": 1798425797.3530784
+  },
+  "13183880": {
+   "title": "中共商丘市党史大事记  1948.11-1993.3  下",
+   "pending_title": "中共商丘市党史大事记-19481119933-下",
+   "aacid": "aacid__duxiu_files__20240613T185929Z__EmK9XwJ748KN4dfDjBHUo8",
+   "data_folder": "annas_archive_data__aacid__duxiu_files__20240613T185929Z--20240613T185930Z",
+   "pdf_size": 885089,
+   "t": 1798427530.5961583,
+   "pages": 4,
+   "integrity": {
+    "md5_ok": true,
+    "size": 885089,
+    "pages": 4,
+    "render_ok": true,
+    "is_repaired": false,
+    "src_md5": "e916f444910c0794c289d378e55eb066"
+   },
+   "status": "uploaded",
+   "dst": "马列之声ebook小组第二十批成果集成(2018.11)/2018.11 part 9/中共商丘市党史大事记-19481119933-下_z__.pdf",
+   "src_md5": "e916f444910c0794c289d378e55eb066",
+   "commit": "3a149331e52875053de07f5c23f6f0f2cfb95126",
+   "repo": "VoiceOfML/VOMEBOOK"
+  },
+  "13070390": {
+   "title": "中国人文社会科学博士硕士文库  续编  哲学卷  上",
+   "pending_title": "中国人文社会科学博士硕士文库-续编-哲学卷-上",
+   "aacid": "aacid__duxiu_files__20240613T203249Z__BWVHHzvKr7Kcwusn7Xyvky",
+   "data_folder": "annas_archive_data__aacid__duxiu_files__20240613T203249Z--20240613T203250Z",
+   "pdf_size": 23416335,
+   "t": 1798427530.596326,
+   "pages": 610,
+   "integrity": {
+    "md5_ok": true,
+    "size": 23416335,
+    "pages": 610,
+    "render_ok": true,
+    "is_repaired": false,
+    "src_md5": "cba07964a804feac789bc899c2dad5c3"
+   },
+   "status": "uploaded",
+   "dst": "马列之声ebook小组第十六批成果集成(2018.10)/2018.10 part 6/中国人文社会科学博士硕士文库-续编-哲学卷-上_z__.pdf",
+   "src_md5": "cba07964a804feac789bc899c2dad5c3",
+   "commit": "3a149331e52875053de07f5c23f6f0f2cfb95126",
+   "repo": "VoiceOfML/VOMEBOOK"
+  },
+  "12192324": {
+   "status": "error",
+   "error": "partial missing_blocks=340",
+   "title": "学习文选  6",
+   "t": 1798426260.6767244
+  },
+  "11236689": {
+   "title": "国际知识  2",
+   "pending_title": "国际知识-2",
+   "aacid": "aacid__duxiu_files__20240613T202751Z__jGaAmme6TYesSvNqrZGAAT",
+   "data_folder": "annas_archive_data__aacid__duxiu_files__20240613T202751Z--20240613T202752Z",
+   "pdf_size": 2450046,
+   "t": 1798427530.5972595,
+   "pages": 157,
+   "integrity": {
+    "md5_ok": true,
+    "size": 2450046,
+    "pages": 157,
+    "render_ok": true,
+    "is_repaired": false,
+    "src_md5": "dc313fe5e5bb2d78dffb08050b699bef"
+   },
+   "status": "uploaded",
+   "dst": "马列之声ebook小组第二十一批成果集成(2018.11)/2018.11 part 4/国际知识-2_z__.pdf",
+   "src_md5": "dc313fe5e5bb2d78dffb08050b699bef",
+   "commit": "3a149331e52875053de07f5c23f6f0f2cfb95126",
+   "repo": "VoiceOfML/VOMEBOOK"
+  },
+  "12147868": {
+   "title": "马克思主义美学研究  第1期",
+   "pending_title": "马克思主义美学研究-第1期",
+   "aacid": "aacid__duxiu_files__20240613T182050Z__FCFWHAunLsboYcKNaL78o4",
+   "data_folder": "annas_archive_data__aacid__duxiu_files__20240613T182050Z--20240613T182051Z",
+   "pdf_size": 16283462,
+   "t": 1798427530.597418,
+   "pages": 474,
+   "integrity": {
+    "md5_ok": true,
+    "size": 16283462,
+    "pages": 474,
+    "render_ok": true,
+    "is_repaired": false,
+    "src_md5": "f91f468c5032e37efd9c41ea28c7acdf"
+   },
+   "status": "uploaded",
+   "dst": "马列之声ebook小组第八批成果集成(2018.8.25)/马列之声ebook小组第八批成果集成(2018.8.25)part 3c/2018.8 part 3/马克思主义美学研究-第1期（2024）.pdf",
+   "src_md5": "f91f468c5032e37efd9c41ea28c7acdf",
+   "commit": "3a149331e52875053de07f5c23f6f0f2cfb95126",
+   "repo": "VoiceOfML/VOMEBOOK"
+  },
+  "10897735": {
+   "status": "error",
+   "error": "partial missing_blocks=94",
+   "title": "保安工作检查汇编  华北煤矿管理总局焦作矿务局  第1期  上",
+   "t": 1798426408.0671902
+  },
+  "10084758": {
+   "status": "error",
+   "error": "partial missing_blocks=20",
+   "title": "开平名人录  第2辑  航空先驱",
+   "t": 1798427349.4337661
+  },
+  "12576187": {
+   "title": "六十年来鲁迅研究论文选  下",
+   "pending_title": "中国现代作家作品研究资料丛书-六十年来鲁迅研究论文选-下",
+   "aacid": "aacid__duxiu_files__20240613T193702Z__V52kWB9A6iTWNGKP3symhm",
+   "data_folder": "annas_archive_data__aacid__duxiu_files__20240613T193702Z--20240613T193703Z",
+   "pdf_size": 2984366,
+   "t": 1798427530.5980432,
+   "pages": 10,
+   "integrity": {
+    "md5_ok": true,
+    "size": 2984366,
+    "pages": 10,
+    "render_ok": true,
+    "is_repaired": false,
+    "src_md5": "5bc1bc328e864b0bb86de1998650398b"
+   },
+   "status": "uploaded",
+   "dst": "马列之声ebook小组第三批成果集成(2018.7.19)/马列之声ebook小组第三批成果集成(2018.7.19) part 4d/2018.7 part 4/中国现代作家作品研究资料丛书-六十年来鲁迅研究论文选-下_z__.pdf",
+   "src_md5": "5bc1bc328e864b0bb86de1998650398b",
+   "commit": "3a149331e52875053de07f5c23f6f0f2cfb95126",
+   "repo": "VoiceOfML/VOMEBOOK"
+  },
+  "13900079": {
+   "status": "error",
+   "error": "partial missing_blocks=3666",
+   "title": "高尔基文集  4  短篇小说  特写  速写  1897-1900",
+   "t": 1798427464.3239512
+  },
+  "11581600": {
+   "title": "马克思的历史、社会和国家学说  马克思的社会学的基本要点",
+   "pending_title": "马克思的历史社会和国家学说-马克思的社会学的基本要点-1988",
+   "aacid": "aacid__duxiu_files__20240613T222146Z__H7oaENLTfFpNhkTD44KWc3",
+   "data_folder": "annas_archive_data__aacid__duxiu_files__20240613T222146Z--20240613T222147Z",
+   "pdf_size": 26697419,
+   "t": 1798427530.598217,
+   "pages": 728,
+   "integrity": {
+    "md5_ok": true,
+    "size": 26697419,
+    "pages": 728,
+    "render_ok": true,
+    "is_repaired": false,
+    "src_md5": "e515b2298801f27df894714e216a27a1"
+   },
+   "status": "uploaded",
+   "dst": "马列之声ebook小组第五批成果集成(2018.7)/马列之声ebook小组第五批成果集成(2018.7)part 1a/2018.7 part 1/马克思的历史社会和国家学说-马克思的社会学的基本要点-1988_z__.pdf",
+   "src_md5": "e515b2298801f27df894714e216a27a1",
+   "commit": "3a149331e52875053de07f5c23f6f0f2cfb95126",
+   "repo": "VoiceOfML/VOMEBOOK"
+  }
+ }
+}

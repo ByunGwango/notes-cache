@@ -1,0 +1,50 @@
+{
+ "batch": "vomedia_video_batch12",
+ "items": [
+  {
+   "title": "花好月圆",
+   "year": "1958",
+   "bvid": "BV1Ru4y1b7tB",
+   "dst": "文艺作品/视频/红色电影《花好月圆》.mp4",
+   "min_sec": 2800,
+   "vdur": 6296,
+   "qn": 16
+  },
+  {
+   "title": "宝葫芦的秘密",
+   "year": "1963",
+   "bvid": "BV1TN411B7gx",
+   "dst": "文艺作品/视频/红色电影《宝葫芦的秘密》.mp4",
+   "min_sec": 2800,
+   "vdur": 4061,
+   "qn": 16
+  },
+  {
+   "title": "在前进的道路上",
+   "year": "1950",
+   "bvid": "BV1rQsw6kEzS",
+   "dst": "文艺作品/视频/红色电影《在前进的道路上》.mp4",
+   "min_sec": 2800,
+   "vdur": 5479,
+   "qn": 16
+  },
+  {
+   "title": "复试",
+   "year": "1957",
+   "bvid": "BV19H4y1q7hr",
+   "dst": "文艺作品/视频/红色电影《复试》.mp4",
+   "min_sec": 2800,
+   "vdur": 2902,
+   "qn": 16
+  },
+  {
+   "title": "人民的战士",
+   "year": "1952",
+   "bvid": "BV1LFCTzBEMW",
+   "dst": "文艺作品/视频/红色电影《人民的战士》.mp4",
+   "min_sec": 2800,
+   "vdur": 5483,
+   "qn": 16
+  }
+ ]
+}

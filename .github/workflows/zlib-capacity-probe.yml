@@ -1,0 +1,44 @@
+name: Zlib Capacity Probe
+
+on:
+  workflow_dispatch:
+    inputs:
+      accounts:
+        description: 'How many accounts to inspect'
+        required: false
+        default: '3'
+        type: string
+      query:
+        description: 'Anonymous search test query'
+        required: false
+        default: '广东党史资料'
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run z-lib capacity probe
+        env:
+          ZL_POOL_B64: ${{ secrets.ZL_POOL_B64 }}
+          ACCOUNTS: ${{ inputs.accounts }}
+          QUERY: ${{ inputs.query }}
+        run: |
+          python -u zlib_capacity_probe.py --accounts "$ACCOUNTS" --query "$QUERY" --out manifests/zlib_capacity_probe.json
+      - name: Upload probe result
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f manifests/zlib_capacity_probe.json ]; then
+            python gh_put_state.py manifests/zlib_capacity_probe.json "zlib capacity probe" || true
+          fi

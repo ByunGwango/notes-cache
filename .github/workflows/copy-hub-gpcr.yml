@@ -1,0 +1,36 @@
+name: Copy Hub ZSM Education to GPCR
+run-name: Copy Hub 全国总书目 education/textbook PDFs to GPCREducation
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            state/gpcr_blocklist.json
+            state/hub_to_gpcr_manifest.json
+            copy_hub_to_gpcr.py
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps
+        run: |
+          python -m pip install -q --upgrade pip
+          python -m pip install -q huggingface_hub requests
+      - name: Copy selected files
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          COPY_MANIFEST: state/hub_to_gpcr_manifest.json
+          GPCR_BLOCKLIST: state/gpcr_blocklist.json
+        run: python -u copy_hub_to_gpcr.py

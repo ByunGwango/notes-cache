@@ -1,0 +1,26 @@
+{
+ "batch": "vomedia_retry1",
+ "items": [
+  {
+   "title": "哀乐中年",
+   "year": 1949,
+   "bvid": "BV1ty4t6cEgz",
+   "dst": "文艺作品/视频/红色电影《哀乐中年》.mp4",
+   "min_sec": 3000
+  },
+  {
+   "title": "解放了的中国",
+   "year": 1950,
+   "bvid": "BV17Asq6AEkF",
+   "dst": "文艺作品/视频/红色纪录片《解放了的中国》.mp4",
+   "min_sec": 3000
+  },
+  {
+   "title": "南岛风云",
+   "year": 1955,
+   "bvid": "BV1hw2ABrErG",
+   "dst": "文艺作品/视频/红色电影《南岛风云》.mp4",
+   "min_sec": 3000
+  }
+ ]
+}

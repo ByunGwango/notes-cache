@@ -1,2 +1,3 @@
 # notes-cache
-Personal notes, scripts, and small utilities
+
+Personal notes, scripts, and small utilities.

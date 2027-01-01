@@ -1,0 +1,40 @@
+name: Zlib Torrent Download Probe
+
+on:
+  workflow_dispatch:
+    inputs:
+      torrent_path:
+        description: 'Path under GeorgeBin/AZLibrary repo'
+        required: false
+        default: 'torrent/torrent-zlib2/pilimi-zlib2-21180000-21229999.torrent'
+        type: string
+      zids:
+        description: 'Comma-separated Z-Library IDs to try'
+        required: false
+        default: '21192115,21196609,21188401,21192465,21193357,21195804,21196493'
+        type: string
+      timeout:
+        description: 'Download timeout seconds'
+        required: false
+        default: '420'
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install aria2
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq aria2
+      - name: Run torrent download probe
+        run: |
+          python -u zl_torrent_dl_probe.py \
+            --torrent-path "${{ inputs.torrent_path }}" \
+            --zids "${{ inputs.zids }}" \
+            --timeout "${{ inputs.timeout }}"

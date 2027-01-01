@@ -1,0 +1,28 @@
+name: ZLib Deleted Card Probe
+run-name: ZLib Deleted Card Probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps
+        run: |
+          python -m pip install -q --upgrade pip
+          python -m pip install -q pynacl
+      - name: Inspect deleted attribute on matched cards
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: python -u zlib_deleted_probe.py

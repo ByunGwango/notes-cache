@@ -1,0 +1,13 @@
+{
+ "time": "2026-12-27 08:09:10",
+ "manifest_torrents": 56,
+ "ok_torrents": 56,
+ "failed_torrents": 0,
+ "files": 439242,
+ "bytes": 15028981496898,
+ "targets": 21293,
+ "matches": 0,
+ "files_index": "state/aa_chinese_files.jsonl.gz",
+ "matches_index": "state/aa_chinese_matches.jsonl.gz",
+ "failed": []
+}

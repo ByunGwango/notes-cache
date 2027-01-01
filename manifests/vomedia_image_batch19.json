@@ -1,0 +1,336 @@
+{
+ "batch": "vomedia_image_batch19",
+ "year_filter": 1976,
+ "categories": [
+  {
+   "category": "Category:Members of the 1st Plenary Session of the Chinese People's Political Consultative Conference",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 200
+  },
+  {
+   "category": "Category:1972 Nixon visit to China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 200
+  },
+  {
+   "category": "Category:Northeast Anti-Japanese United Army",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 150
+  },
+  {
+   "category": "Category:People associated with the Second Sino-Japanese War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 150
+  },
+  {
+   "category": "Category:Zhou Enlai",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 150
+  },
+  {
+   "category": "Category:May Fourth Movement",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 150
+  },
+  {
+   "category": "Category:Mao Zedong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 150
+  },
+  {
+   "category": "Category:Second Sino-Japanese War in 1937",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 150
+  },
+  {
+   "category": "Category:Quotations from Chairman Mao",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 100
+  },
+  {
+   "category": "Category:Maps of the Second Sino-Japanese War",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 100
+  },
+  {
+   "category": "Category:Propaganda in the Second Sino-Japanese War",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 100
+  },
+  {
+   "category": "Category:Photographs of the Qing dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Reorganized National Government of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Burma Road",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Japanese settlers in Manchuria",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Red Guards (China)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Propaganda in the World War II in the Pacific",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 100
+  },
+  {
+   "category": "Category:Chinese Soviet Republic",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Soong Ching-ling",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Group photographs in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Second Sino-Japanese War in 1938",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Occupation of China by Japan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1967 in Beijing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Struggle session",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Second Sino-Japanese War photographs by Sha Fei",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Children in the Second Sino-Japanese War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Long March",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Founding Ceremony of People's Republic of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Chen Duxiu",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:China Incident Pictorial, Asahi",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:People of the Cultural Revolution",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Second Sino-Japanese War in 1945",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Chinese posters with Mao Zedong",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 100
+  },
+  {
+   "category": "Category:Political Consultative Conference 1945-46",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Chinese revolutionary operas",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Cultural Revolution in Tibet",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Xi'an Incident",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1955 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1949 events in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Battles of the Second Sino-Japanese War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Second Sino-Japanese War forces",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1956 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:People of China in 1972",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Second Sino-Japanese War in 1939",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Anti-Western sentiment in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:People of China in 1954",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1967 in China by city",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1967 in China by province",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Photographs of China by period",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Chongqing Negotiations",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1949 in China by month",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:People of China in 1949",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:People of China in 1967",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Second Sino-Japanese War in 1941",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1949 maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 100
+  },
+  {
+   "category": "Category:People of China in 1955",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Second Sino-Japanese War in 1940",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Second Sino-Japanese War in 1944",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:People of China in 1951",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:1967 in China by month",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Second Sino-Japanese War in 1943",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:People of China in 1956",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:People of China in 1957",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:People of China in 1952",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:People of China in 1953",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:People of China in 1966",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  }
+ ]
+}

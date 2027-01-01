@@ -1,0 +1,52 @@
+name: VOMPAPER IA Newspaper Relay
+
+on:
+  workflow_dispatch:
+    inputs:
+      manifest:
+        description: 'Manifest path in repo'
+        required: true
+        default: 'vompaper_manifests/wave1_small.json'
+      max_items:
+        description: 'Max newly uploaded files this run'
+        required: false
+        default: '300'
+        type: string
+      dry_run:
+        description: 'Download + verify only; no HF upload'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vompaper-ia-relay-${{ inputs.manifest }}
+  cancel-in-progress: false
+
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - name: Checkout scripts/manifests
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install -q --upgrade pip
+          python -m pip install -q huggingface_hub requests pypdf
+
+      - name: Run VOMPAPER IA relay
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_REPO: VoiceOfML/VOMPAPER
+          MAX_ITEMS: ${{ inputs.max_items }}
+        run: |
+          python vompaper_ia_relay.py --manifest "${{ inputs.manifest }}" --max-items "${{ inputs.max_items }}" $([ "${{ inputs.dry_run }}" = "true" ] && echo --dry-run)

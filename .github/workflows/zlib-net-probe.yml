@@ -1,0 +1,27 @@
+name: Zlib Net Probe
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Probe z-lib endpoints from GitHub runner
+        run: |
+          for u in \
+            https://z-lib.ms/ \
+            https://z-lib.ms/s/%E7%94%B5%E5%B7%A5%E5%AD%A6 \
+            https://z-library.sk/ \
+            https://z-lib.gs/ \
+            https://z-lib.io/ \
+          ; do
+            printf '%s ' "$u"
+            curl -4 -sS -L -A 'Mozilla/5.0' -o /dev/null -w 'http=%{http_code} time=%{time_total} ip=%{remote_ip}\n' --max-time 20 "$u" || true
+          done
+          echo '=== DNS ==='
+          getent ahostsv4 z-lib.ms | head -n 3 || true

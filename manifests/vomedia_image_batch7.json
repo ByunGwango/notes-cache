@@ -1,0 +1,76 @@
+{
+ "batch": "vomedia_image_batch7",
+ "year_filter": 1976,
+ "categories": [
+  {
+   "category": "Category:Old maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 400
+  },
+  {
+   "category": "Category:19th-century maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 300
+  },
+  {
+   "category": "Category:20th-century maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 300
+  },
+  {
+   "category": "Category:Old maps of Beijing",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 100
+  },
+  {
+   "category": "Category:Old maps of Shanghai",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 120
+  },
+  {
+   "category": "Category:Old maps of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 120
+  },
+  {
+   "category": "Category:Old maps of Macau",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Taiwan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 120
+  },
+  {
+   "category": "Category:Old maps of Tibet",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Manchuria",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Guangzhou",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Nanjing",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Tianjin",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 400
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "batch": "vomedia_image_batch12",
+ "year_filter": 1976,
+ "categories": [
+  {
+   "category": "Category:November 1945 China photographs",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:August 1929 China photographs",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:October 1954 China photographs",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:January 1947 China photographs",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:November 1927 China photographs",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:March 1945 China photographs",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:May 1914 China photographs",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:December 1958 China photographs",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:December 1912 China photographs",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:July 1947 China photographs",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:June 1945 China photographs",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:June 1935 China photographs",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:October 1941 China photographs",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:May 1934 China photographs",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:February 1946 China photographs",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Images from \"An album mainly of landscape photographs of China\"",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:China in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 120
+  },
+  {
+   "category": "Category:Men of China in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Women of China in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Events in China in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Transport in China in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Provinces of China in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:People of China in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Land transport in China in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Road transport in China in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Cities in China in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Street scenes in China in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Rail transport in China in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:International relations of China in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:China in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 120
+  },
+  {
+   "category": "Category:Men of China in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Women of China in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Events in China in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Transport in China in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Provinces of China in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:People of China in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Land transport in China in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Road transport in China in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Cities in China in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Street scenes in China in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Rail transport in China in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:International relations of China in the 1960s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Xinjiang",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 150
+  },
+  {
+   "category": "Category:Chinese-language propaganda posters",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 80
+  },
+  {
+   "category": "Category:Propaganda posters in Chinese",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 80
+  },
+  {
+   "category": "Category:World War II propaganda posters from China",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 80
+  },
+  {
+   "category": "Category:World War II posters from China",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 80
+  },
+  {
+   "category": "Category:World War II propaganda posters of China",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 80
+  },
+  {
+   "category": "Category:World War II propaganda of China",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 80
+  },
+  {
+   "category": "Category:Propaganda Poster Art Centre",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 80
+  },
+  {
+   "category": "Category:Second Chinese Civil War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/中国内战",
+   "limit": 80
+  },
+  {
+   "category": "Category:First Chinese Civil War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/中国内战",
+   "limit": 80
+  },
+  {
+   "category": "Category:Battles of the Chinese Civil War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/中国内战",
+   "limit": 80
+  },
+  {
+   "category": "Category:Battles of the Second Chinese Civil War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/中国内战",
+   "limit": 80
+  },
+  {
+   "category": "Category:People associated with the Chinese Civil War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/中国内战",
+   "limit": 80
+  },
+  {
+   "category": "Category:Equipment of the Chinese Civil War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/中国内战",
+   "limit": 80
+  },
+  {
+   "category": "Category:Manchuria during Chinese Civil War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/中国内战",
+   "limit": 80
+  },
+  {
+   "category": "Category:Military people of the Chinese Civil War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/中国内战",
+   "limit": 80
+  },
+  {
+   "category": "Category:1931 First Chinese Civil War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/中国内战",
+   "limit": 80
+  },
+  {
+   "category": "Category:1949 Second Chinese Civil War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/中国内战",
+   "limit": 80
+  },
+  {
+   "category": "Category:1946 Second Chinese Civil War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/中国内战",
+   "limit": 80
+  },
+  {
+   "category": "Category:1935 First Chinese Civil War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/中国内战",
+   "limit": 80
+  },
+  {
+   "category": "Category:1950 Second Chinese Civil War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/中国内战",
+   "limit": 80
+  },
+  {
+   "category": "Category:Maps of the Chinese Civil War",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  }
+ ]
+}

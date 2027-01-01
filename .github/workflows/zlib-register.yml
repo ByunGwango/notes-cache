@@ -1,0 +1,68 @@
+name: Zlib Remote Register
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'Tokens to try in this job'
+        required: false
+        default: '1'
+        type: string
+      shard_index:
+        description: 'Token partition index'
+        required: false
+        default: '0'
+        type: string
+      shard_count:
+        description: 'Token partition count'
+        required: false
+        default: '1'
+        type: string
+      provider:
+        description: 'tempmail, outlook or imap'
+        required: false
+        default: 'tempmail'
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install deps
+        run: |
+          python -m pip install -q --upgrade pip
+          python -m pip install -q requests pynacl
+
+      - name: Run z-lib registration
+        env:
+          ZL_OUTLOOK_TOKENS_B64: ${{ secrets.ZL_OUTLOOK_TOKENS_B64 }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          LIMIT: ${{ inputs.limit }}
+          SHARD_INDEX: ${{ inputs.shard_index }}
+          SHARD_COUNT: ${{ inputs.shard_count }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+          PROVIDER: ${{ inputs.provider }}
+        run: |
+          OUT="state/new_accounts_enc/reg_${PROVIDER}_${SHARD_INDEX}_${GITHUB_RUN_ID}.txt"
+          echo "OUT=$OUT" >> "$GITHUB_ENV"
+          python -u zlib_register_remote.py --limit "$LIMIT" --shard-index "$SHARD_INDEX" --shard-count "$SHARD_COUNT" --provider "$PROVIDER" --out "$OUT"
+
+      - name: Upload encrypted new accounts
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f "$OUT" ]; then
+            python gh_put_state.py "$OUT" "encrypted new z-lib accounts shapshots" || true
+          fi

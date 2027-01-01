@@ -1,0 +1,45 @@
+name: Anna Chinese Index
+
+on:
+  workflow_dispatch:
+    inputs:
+      note:
+        description: 'Optional note'
+        required: false
+        default: 'build chinese torrent file index'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aa-index
+  cancel-in-progress: false
+
+jobs:
+  aa-index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps
+        run: |
+          python -m pip install -q --upgrade pip
+          python -m pip install -q requests pyahocorasick
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq p7zip-full curl
+      - name: Build Chinese torrent file index
+        run: python -u aa_chinese_index_worker.py
+      - name: Commit compact state
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for f in state/aa_chinese_files.jsonl.gz state/aa_chinese_matches.jsonl.gz state/aa_chinese_index_stats.json; do
+            if [ -f "$f" ]; then
+              python gh_put_state.py "$f" "aa chinese index state: $f"
+            fi
+          done

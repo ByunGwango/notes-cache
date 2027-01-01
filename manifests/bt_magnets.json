@@ -1,0 +1,38 @@
+[
+  {
+    "name": "meta_chinese_architecture",
+    "display_name": "annas_archive_meta__aacid__chinese_architecture_records__20241229T135101Z--20241229T135101Z.jsonl.seekable.zst.torrent",
+    "magnet": "magnet:?xt=urn:btih:b3264f467e6dc7085122f9360b1ce4d1ef641b3e&dn=annas_archive_meta__aacid__chinese_architecture_records__20241229T135101Z--20241229T135101Z.jsonl.seekable.zst.torrent&tr=udp://tracker.opentrackr.org:1337/announce",
+    "seeders": 961,
+    "leechers": 2,
+    "data_size": 552102,
+    "num_files": 1
+  },
+  {
+    "name": "data_cgiym_chinese",
+    "display_name": "annas_archive_data__aacid__upload_files_cgiym_chinese__20240510T173933Z--20240510T173934Z.torrent",
+    "magnet": "magnet:?xt=urn:btih:8c6f1a3bedd50b18b35c59039be83f4011b60076&dn=annas_archive_data__aacid__upload_files_cgiym_chinese__20240510T173933Z--20240510T173934Z.torrent&tr=udp://tracker.opentrackr.org:1337/announce",
+    "seeders": 7,
+    "leechers": 0,
+    "data_size": 300013523363,
+    "num_files": 7140
+  },
+  {
+    "name": "zlib_0_119999",
+    "display_name": "pilimi-zlib-0-119999.torrent",
+    "magnet": "magnet:?xt=urn:btih:d929fc6b92bd4e6e14257c2c97e1e2893d449df8&dn=pilimi-zlib-0-119999.torrent&tr=udp://tracker.opentrackr.org:1337/announce",
+    "seeders": 38,
+    "leechers": 4,
+    "data_size": 35715196491,
+    "num_files": 118327
+  },
+  {
+    "name": "zlib_120000_419999",
+    "display_name": "pilimi-zlib-120000-419999.torrent",
+    "magnet": "magnet:?xt=urn:btih:f8feebf5da23db051815aee42c87926f0fceceed&dn=pilimi-zlib-120000-419999.torrent&tr=udp://tracker.opentrackr.org:1337/announce",
+    "seeders": 21,
+    "leechers": 3,
+    "data_size": 83658940945,
+    "num_files": 192396
+  }
+]

@@ -1,0 +1,99 @@
+name: Duxiu GPCR Expand
+run-name: "Duxiu GPCR ${{ inputs.manifest }} off=${{ inputs.offset }} lim=${{ inputs.limit }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      manifest:
+        description: 'Manifest path in repo'
+        required: true
+        default: 'manifests/duxiu_gpcr_remaining_ordered.json'
+      offset:
+        description: 'Start offset'
+        required: false
+        default: '0'
+      limit:
+        description: 'Max targets (0=all)'
+        required: false
+        default: '500'
+      state_path:
+        description: 'State path to write'
+        required: false
+        default: 'state/duxiu_gpcr_remaining_0_500.json'
+      peer_timeout:
+        description: 'BT peer timeout seconds'
+        required: false
+        default: '420'
+      retry_rounds:
+        description: 'BT retry rounds'
+        required: false
+        default: '2'
+      stall_timeout:
+        description: 'Stop a download round after this many seconds without new blocks'
+        required: false
+        default: '120'
+      aria2_fallback:
+        description: 'Use aria2 full-piece fallback for incomplete targets'
+        required: false
+        default: false
+        type: boolean
+      fallback_timeout:
+        description: 'aria2 full-piece fallback timeout seconds'
+        required: false
+        default: '900'
+      dry_run:
+        description: 'Dry run (no HF upload)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: duxiu-gpcr-${{ inputs.state_path }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq aria2
+          python -m pip install -q --upgrade pip
+          python -m pip install -q huggingface_hub pymupdf rapidocr_onnxruntime numpy pillow
+      - name: Run Duxiu GPCR worker
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_ENDPOINT: https://huggingface.co
+          HF_HUB_DISABLE_XET: '1'
+        run: |
+          python -u duxiu_gpcr_worker.py \
+            --manifest "${{ inputs.manifest }}" \
+            --offset "${{ inputs.offset }}" \
+            --limit "${{ inputs.limit }}" \
+            --state "${{ inputs.state_path }}" \
+            --peer-timeout "${{ inputs.peer_timeout }}" \
+            --retry-rounds "${{ inputs.retry_rounds }}" \
+            --stall-timeout "${{ inputs.stall_timeout }}" \
+            --fallback-timeout "${{ inputs.fallback_timeout }}" \
+            ${{ inputs.aria2_fallback && '--aria2-fallback' || '' }} \
+            ${{ inputs.dry_run && '--dry-run' || '' }}
+      - name: Upload state to repo
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          STATE_PATH: ${{ inputs.state_path }}
+        run: |
+          if [ -f "$STATE_PATH" ]; then
+            python gh_put_state.py "$STATE_PATH" "duxiu gpcr state $(basename $STATE_PATH)"
+          else
+            echo "NO_STATE_FILE"
+          fi

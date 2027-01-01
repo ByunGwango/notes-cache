@@ -1,0 +1,136 @@
+{
+ "batch": "vomedia_image_batch11",
+ "year_filter": 1976,
+ "categories": [
+  {
+   "category": "Category:Historical photographs of Chongqing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 120
+  },
+  {
+   "category": "Category:Historical photographs of Macau",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 120
+  },
+  {
+   "category": "Category:Historical photographs of Heilongjiang",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Historical photographs of Gansu",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Historical photographs of Guangxi",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Historical photographs of Anhui",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Historical photographs of Liaoning",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Historical photographs of Jilin",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Jiangxi",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Historical photographs of Hunan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Historical photographs of Qinghai",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Historical photographs of Hainan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 60
+  },
+  {
+   "category": "Category:Historical photographs of Tibet",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Historical photographs of Fujian",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Historical photographs of Inner Mongolia",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 80
+  },
+  {
+   "category": "Category:Photographs of China by Andrew West",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 200
+  },
+  {
+   "category": "Category:19th-century black and white photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/黑白照片",
+   "limit": 300
+  },
+  {
+   "category": "Category:Sepia photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 150
+  },
+  {
+   "category": "Category:20th-century photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 300
+  },
+  {
+   "category": "Category:Old Chinese maps posterior to 1500",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 100
+  },
+  {
+   "category": "Category:Maps of China by decade",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 100
+  },
+  {
+   "category": "Category:Maps of the history of Taiwan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 100
+  },
+  {
+   "category": "Category:18th-century maps of Beijing",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:19th-century maps of Beijing",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 100
+  },
+  {
+   "category": "Category:20th-century maps of Beijing",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 100
+  },
+  {
+   "category": "Category:20th-century maps of Shanghai",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 100
+  }
+ ]
+}

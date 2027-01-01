@@ -1,0 +1,19 @@
+{
+ "batch": "vomedia_retry2",
+ "items": [
+  {
+   "title": "早春二月",
+   "year": 1963,
+   "bvid": "BV1LhZNBSEbh",
+   "dst": "文艺作品/视频/红色电影《早春二月》.mp4",
+   "min_sec": 3000
+  },
+  {
+   "title": "小梅的梦",
+   "year": 1954,
+   "bvid": "BV1az421B7ky",
+   "dst": "文艺作品/视频/动画片《小梅的梦》.mp4",
+   "min_sec": 60
+  }
+ ]
+}

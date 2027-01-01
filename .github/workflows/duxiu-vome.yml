@@ -1,0 +1,46 @@
+name: Duxiu VOMEBOOK Fallback
+on:
+  workflow_dispatch:
+    inputs:
+      manifest:
+        required: true
+        default: 'manifests/duxiu_vome_candidates.json'
+      state_path:
+        required: false
+        default: 'state/duxiu_vome_results.json'
+permissions:
+  contents: write
+concurrency:
+  group: duxiu-vome-fallback
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq aria2
+          python -m pip install -q --upgrade pip
+          python -m pip install -q huggingface_hub pymupdf pypinyin numpy pillow
+      - name: Run Duxiu VOMEBOOK fallback
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_ENDPOINT: https://huggingface.co
+          HF_HUB_DISABLE_XET: '1'
+        run: |
+          python -u duxiu_vome_worker.py \
+            --manifest "${{ inputs.manifest }}" \
+            --state "${{ inputs.state_path }}"
+      - name: Upload state
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          STATE_PATH: ${{ inputs.state_path }}
+        run: |
+          if [ -f "$STATE_PATH" ]; then python gh_put_state.py "$STATE_PATH" "duxiu vomebook fallback state"; else echo NO_STATE_FILE; fi

@@ -1,0 +1,60 @@
+name: Teachers Lun Scan
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_queries:
+        description: 'Limit number of queries (0=all)'
+        required: false
+        default: '0'
+        type: string
+      pages:
+        description: 'Max result pages per query'
+        required: false
+        default: '2'
+        type: string
+      out:
+        description: 'Output path in repo'
+        required: false
+        default: 'manifests/teachers_lun_candidates.json'
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install deps
+        run: |
+          python -m pip install -q --upgrade pip
+          python -m pip install -q huggingface_hub requests
+
+      - name: Run Teachers 论xxx scan
+        env:
+          ZL_POOL_B64: ${{ secrets.ZL_POOL_B64 }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          OUT: ${{ inputs.out }}
+          MAX_QUERIES: ${{ inputs.max_queries }}
+          PAGES: ${{ inputs.pages }}
+        run: |
+          python -u teachers_lun_scan.py --out "$OUT" --max-queries "$MAX_QUERIES" --pages "$PAGES"
+
+      - name: Upload candidates state
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          OUT: ${{ inputs.out }}
+        run: |
+          if [ -f "$OUT" ]; then
+            python gh_put_state.py "$OUT" "Teachers 论xxx scan candidates" || true
+          fi

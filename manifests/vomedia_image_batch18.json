@@ -1,0 +1,511 @@
+{
+ "batch": "vomedia_image_batch18",
+ "year_filter": 1976,
+ "categories": [
+  {
+   "category": "Category:16th-century maps of Beijing",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:17th-century maps of Beijing",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Shanghai",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:17th-century maps of Shanghai",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:18th-century maps of Shanghai",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Tianjin",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:17th-century maps of Tianjin",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:18th-century maps of Tianjin",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Tianjin",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:20th-century maps of Tianjin",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Chongqing",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:17th-century maps of Chongqing",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:18th-century maps of Chongqing",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Chongqing",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:20th-century maps of Chongqing",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Hebei",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:17th-century maps of Hebei",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:18th-century maps of Hebei",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Hebei",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:20th-century maps of Hebei",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Shanxi",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Shanxi",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Inner Mongolia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:17th-century maps of Inner Mongolia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Liaoning",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:17th-century maps of Liaoning",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:18th-century maps of Liaoning",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Liaoning",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Jilin",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Jilin",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Heilongjiang",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Heilongjiang",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Jiangsu",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Jiangsu",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Zhejiang",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Zhejiang",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Anhui",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Anhui",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Fujian",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Fujian",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Jiangxi",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Jiangxi",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Shandong",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Shandong",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Henan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Henan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Hubei",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Hubei",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Hunan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Hunan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Guangdong",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:18th-century maps of Guangdong",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Guangdong",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Guangxi",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Guangxi",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Hainan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:17th-century maps of Hainan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:18th-century maps of Hainan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Hainan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:20th-century maps of Hainan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Sichuan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Sichuan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Guizhou",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Guizhou",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Yunnan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Yunnan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Tibet",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Shaanxi",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Shaanxi",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Gansu",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Qinghai",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:17th-century maps of Qinghai",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Qinghai",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Ningxia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:17th-century maps of Ningxia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:18th-century maps of Ningxia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Ningxia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:20th-century maps of Ningxia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Xinjiang",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:17th-century maps of Xinjiang",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Xinjiang",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:17th-century maps of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:18th-century maps of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Macau",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:17th-century maps of Macau",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:18th-century maps of Macau",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Macau",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:20th-century maps of Macau",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Manchuria",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:18th-century maps of Manchuria",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:20th-century maps of Manchuria",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Zhili",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Zhili",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Fengtian",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:18th-century maps of Fengtian",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:19th-century maps of Fengtian",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:20th-century maps of Fengtian",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:16th-century maps of Mongolia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:17th-century maps of Mongolia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  },
+  {
+   "category": "Category:20th-century maps of Mongolia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 50
+  }
+ ]
+}

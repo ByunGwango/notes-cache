@@ -1,0 +1,116 @@
+{
+ "batch": "vomedia_image_batch10",
+ "year_filter": 1976,
+ "categories": [
+  {
+   "category": "Category:Frank and Frances Carpenter Collection black and white photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 300
+  },
+  {
+   "category": "Category:Historical photographs of Beijing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 200
+  },
+  {
+   "category": "Category:Historical photographs of Shanghai",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 200
+  },
+  {
+   "category": "Category:Historical photographs of Tianjin",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 120
+  },
+  {
+   "category": "Category:Historical photographs of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 200
+  },
+  {
+   "category": "Category:Historical photographs of Guangdong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 120
+  },
+  {
+   "category": "Category:Historical photographs of Zhejiang",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 120
+  },
+  {
+   "category": "Category:Historical photographs of Jiangsu",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 120
+  },
+  {
+   "category": "Category:Historical photographs of Shandong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 120
+  },
+  {
+   "category": "Category:Historical photographs of Sichuan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 120
+  },
+  {
+   "category": "Category:Historical photographs of Yunnan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Historical photographs of Hubei",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Historical photographs of Henan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Historical photographs of Hebei",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Historical photographs of Shanxi",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Historical photographs of Shaanxi",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 100
+  },
+  {
+   "category": "Category:Old maps of cities in China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:16th-century maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:17th-century maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 100
+  },
+  {
+   "category": "Category:18th-century maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 150
+  },
+  {
+   "category": "Category:1950s maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 100
+  },
+  {
+   "category": "Category:1960s maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 100
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "records": {
+  "11006989": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=111",
+   "title": "共产党员读本  第1册",
+   "t": 1798462406.4797637
+  },
+  "10861990": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=121",
+   "title": "国营商业拨款与信贷讲义",
+   "t": 1798462796.7797077
+  },
+  "11487999": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=418",
+   "title": "国营商业企业会计核算讲义  下",
+   "t": 1798462796.7797947
+  },
+  "11396112": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=145",
+   "title": "计算数学讲义  （五）  最优化方法",
+   "t": 1798463177.6189327
+  },
+  "12280864": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=466",
+   "title": "中共党史教学参考资料  民主革命时期  第3册",
+   "t": 1798463177.6189914
+  },
+  "11065675": {
+   "title": "内燃机的维护与修理讲义",
+   "author": "河北省农业厅机械管理局编著",
+   "publisher": "北京：农业出版社",
+   "year": "1960",
+   "aacid": "aacid__duxiu_files__20240613T211620Z__nfAqbuyYhnVTFtkZ4SWdTu",
+   "data_folder": "annas_archive_data__aacid__duxiu_files__20240613T211620Z--20240613T211621Z",
+   "pdf_size": 3100333,
+   "t": 1798467790.3163652,
+   "pages": 103,
+   "integrity": {
+    "md5_ok": true,
+    "size": 3100333,
+    "pages": 103,
+    "render_ok": true,
+    "is_repaired": false
+   },
+   "ocr_years": [
+    1960
+   ],
+   "ocr_snippet": "内燃机的维护 与修理讲义 河北省农林厅机械管理局著 农业出版社 | 前言 为了改变我国农业生产的落后面貌，党提出了实現四化 （水利化机械化、化学化、电气化）进行农业技术改造的新任 务。目前全国人民在总路的鼓舞下，正在森藏烈烈的开展着 水利建設高潮，随着水利化的实現，大量的排灌机械将陆續輸 送到农村，为了使好用好，充分发挥机器效能，在农业生产上 起到应有作用，必须相应的訓辣好司机和修理人員，从而使机 器正常运轉。特别是各种内燃机构造比较复杂，操作技术要 求高，司机手更须具有一定的理知識和实际的使用修理 技能，以保证机器經常处于良好的技术状态。 为了适应当前农村技术人員的需要，本書写了有关内 燃机",
+   "print_year_max": 1960,
+   "dst": "物理/工业物理/内燃机的维护与修理讲义（1960）.pdf",
+   "status": "uploaded",
+   "commit": "bae0a3965b7dc88031925f7372370b1eb91f2f3e"
+  },
+  "11743380": {
+   "title": "工友必读  化学大纲",
+   "author": "许寒生编",
+   "publisher": "上海：中华书局",
+   "year": "1951",
+   "aacid": "aacid__duxiu_files__20240613T211620Z__FyD5TGF4B4Z7NUxMfXkfhj",
+   "data_folder": "annas_archive_data__aacid__duxiu_files__20240613T211620Z--20240613T211621Z",
+   "pdf_size": 3418983,
+   "t": 1798467790.3170483,
+   "pages": 53,
+   "integrity": {
+    "md5_ok": true,
+    "size": 3418983,
+    "pages": 53,
+    "render_ok": true,
+    "is_repaired": false
+   },
+   "ocr_years": [],
+   "ocr_snippet": "工友总湖 化學大锅 許寒生 38 中华書局出版 | 工友必讀 化學大 目錄 第一章 浅近化学原理 第二章重要化學藥品的介绍 第三章燃料和水· 第四章，鋼鐵和合金 第五章·常用物料的介绍 .29 第六章食和衣·…· .35 第七章工廠安至· 第八章原料贮藏法 48 |  | 、工友必讀 化學大 第一章浅近化學原理 在化學的定羲以前，我們必定要瞭解一些事情，火為什 鹰能烧起來，空氣是什鹰东西. 買了一枝洋，把它點起來，過了個鐘點，蛾爆就烧 完了，但是你没有注意到一個問題，現在你用點好的螺爆，盖 在一個大的不漏氣的玻璃罩裹面，因為玻璃是透明的，可以看 得到裹面，這根燃著的不一會兒就熄减了，你可以把玻",
+   "print_year_max": 0,
+   "dst": "化学/0、中学化学教材/工友必读  化学大纲（1951）.pdf",
+   "status": "uploaded",
+   "commit": "bae0a3965b7dc88031925f7372370b1eb91f2f3e"
+  },
+  "11844423": {
+   "title": "轻工业工人文化技术课本  酒精生产",
+   "author": "李惠敏著",
+   "publisher": "轻工业出版社",
+   "year": "1959",
+   "aacid": "aacid__duxiu_files__20240613T211620Z__4in9AQgpuSRg2gdUsRFLYX",
+   "data_folder": "annas_archive_data__aacid__duxiu_files__20240613T211620Z--20240613T211621Z",
+   "pdf_size": 3455329,
+   "t": 1798467790.3175423,
+   "pages": 54,
+   "integrity": {
+    "md5_ok": true,
+    "size": 3455329,
+    "pages": 54,
+    "render_ok": true,
+    "is_repaired": false
+   },
+   "ocr_years": [
+    1959
+   ],
+   "ocr_snippet": "轻工业工人文化技术課本 人文化技 酒精生产 5./2.17. 李惠敏著 轻工业出版社 | 轻工业工人文化技尤課本 酒精生产 李惠敏著 轻工业出版社 1959年·北京 | 目录 第一課为什么要生产酒精 ..(3) 第二課 用什么生产酒精···· (6) 第三課 含淀粉原料的蒸煮 ·(10) 第四 如何制造糖化剂··. ·(14) 第五 糊化糖化的方法· (23) 第六課 如何制造酒母· ·(26) 第七課 糖化发酵的方法 ..(30) 第八課 酒精的蒸馏.··· ..(34) 第九 糖蜜原料制造酒精的方法 ...(37) 第十課 白酒精触潜精的方法·．．... ....(41) 第十一棵 酒精生",
+   "print_year_max": 1959,
+   "dst": "综合/教育/轻工业工人文化技术课本  酒精生产（1959）.pdf",
+   "status": "uploaded",
+   "commit": "bae0a3965b7dc88031925f7372370b1eb91f2f3e"
+  },
+  "11014900": {
+   "title": "谈谈工农教育教学法问题",
+   "author": "丁兆一编著",
+   "publisher": "武汉：湖北人民出版社",
+   "year": "1955",
+   "aacid": "aacid__duxiu_files__20240613T211620Z__96o4e7X73ctj5v6tkhRwcf",
+   "data_folder": "annas_archive_data__aacid__duxiu_files__20240613T211620Z--20240613T211621Z",
+   "pdf_size": 5081000,
+   "t": 1798467790.3180938,
+   "pages": 107,
+   "integrity": {
+    "md5_ok": true,
+    "size": 5081000,
+    "pages": 107,
+    "render_ok": true,
+    "is_repaired": false
+   },
+   "ocr_years": [],
+   "ocr_snippet": "35344 谈工農教育 教學法問題 丁兆一福著 8 51211 31 湖北人民出版社 | 定價：三角二分 | 谈工晨教育教學法問題 丁兆一著 湖北人民出版社 一九五五年·武漠 | 内容提要 本善根據我國過渡時期工教的方触，精合我 國工覆教育中的寶际情况，和作者自已的髓會，通俗 地逃了工舞教育的方针與任務，和工教育中的 宇、高小文、算等教學問題，可供工晨教育工作 诸和工鬓业餘學校教師参考。 谈工典教育教學法問题 丁兆-著 湖北人民出版社出版（厦口解放大道332） 武硬市著刊出放美管紫许可新出字第-转 新華書店武演發行所發行 江漢印製廠印刷 鲁 書號：286·787X1092耗 和强·70,000",
+   "print_year_max": 0,
+   "dst": "综合/教育/谈谈工农教育教学法问题（1955）.pdf",
+   "status": "uploaded",
+   "commit": "bae0a3965b7dc88031925f7372370b1eb91f2f3e"
+  },
+  "11242405": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=202",
+   "title": "振动理论  试用本",
+   "t": 1798464178.9742684
+  },
+  "11534897": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=257",
+   "title": "统计学讲义  初稿  第2分册",
+   "t": 1798464574.742951
+  },
+  "12118197": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=300",
+   "title": "教育学讲义  （上册）",
+   "t": 1798464970.1416461
+  },
+  "10242544": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=344",
+   "title": "马列主义关于国家与法权理论教程  上",
+   "t": 1798464970.1417506
+  },
+  "11742637": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=306",
+   "title": "初级俄文读本  第1册  第8版",
+   "t": 1798465368.6393661
+  },
+  "12403616": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=439",
+   "title": "汉语拼音字母广播教学课本",
+   "t": 1798465368.639458
+  },
+  "11721217": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=312",
+   "title": "肥皂工人技术教材",
+   "t": 1798465764.0892084
+  },
+  "11177046": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=338",
+   "title": "轧钢工人教材",
+   "t": 1798466161.563441
+  },
+  "11328361": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=500",
+   "title": "农业知识教学参考资料  1960年  第1辑",
+   "t": 1798466161.5635118
+  },
+  "11704655": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=326",
+   "title": "哈尔滨工业大学讲义  电器  上",
+   "t": 1798466589.4741375
+  },
+  "12777759": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=413",
+   "title": "物理学  第四章  试用教材",
+   "t": 1798466986.5393038
+  },
+  "11848738": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=470",
+   "title": "学工教材",
+   "t": 1798467382.3958294
+  },
+  "11724885": {
+   "status": "error",
+   "error": "partial download incomplete missing_blocks=494",
+   "title": "硬化油生产工人技术教材",
+   "t": 1798467778.7462525
+  }
+ }
+}

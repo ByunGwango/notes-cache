@@ -1,0 +1,151 @@
+{
+ "batch": "vomedia_image_batch15",
+ "year_filter": 1976,
+ "categories": [
+  {
+   "category": "Category:Old maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 1000
+  },
+  {
+   "category": "Category:Maps of China by year",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Maps of China by decade",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Maps of Hong Kong by decade",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 120
+  },
+  {
+   "category": "Category:Old maps of Hsinchu City",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 60
+  },
+  {
+   "category": "Category:Old maps of Hsinchu County",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 60
+  },
+  {
+   "category": "Category:Old maps of Chiayi City",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 60
+  },
+  {
+   "category": "Category:Old maps of Chiayi County",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 60
+  },
+  {
+   "category": "Category:Old maps of Asia by country",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 150
+  },
+  {
+   "category": "Category:16th-century maps of East Asia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:17th-century maps of East Asia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 100
+  },
+  {
+   "category": "Category:18th-century maps of East Asia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 120
+  },
+  {
+   "category": "Category:19th-century maps of East Asia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 150
+  },
+  {
+   "category": "Category:20th-century maps of East Asia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 150
+  },
+  {
+   "category": "Category:Old maps of Mongolia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of South Asia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Details of old maps of Asia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:19th-century maps of Shanghai",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:19th-century maps of Gansu",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:19th-century maps of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:19th-century maps of Manchuria",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:18th-century maps of Heilongjiang",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 60
+  },
+  {
+   "category": "Category:18th-century maps of Henan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 60
+  },
+  {
+   "category": "Category:18th-century maps of Guangxi",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 60
+  },
+  {
+   "category": "Category:18th-century maps of Mongolia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 60
+  },
+  {
+   "category": "Category:18th-century maps of Inner Mongolia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 60
+  },
+  {
+   "category": "Category:18th-century maps of Xinjiang",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 60
+  },
+  {
+   "category": "Category:19th-century maps of Mongolia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 60
+  },
+  {
+   "category": "Category:19th-century maps of Inner Mongolia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 60
+  }
+ ]
+}

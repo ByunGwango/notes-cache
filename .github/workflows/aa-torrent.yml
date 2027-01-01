@@ -1,0 +1,65 @@
+name: Anna Torrent Select
+
+on:
+  workflow_dispatch:
+    inputs:
+      magnet:
+        description: 'Anna backup torrent magnet'
+        required: true
+        default: 'magnet:?xt=urn:btih:8c6f1a3bedd50b18b35c59039be83f4011b60076&dn=annas_archive_data__aacid__upload_files_cgiym_chinese__20240510T173933Z--20240510T173934Z.torrent&tr=udp://tracker.opentrackr.org:1337/announce'
+      manifest:
+        description: 'Target manifest path'
+        required: false
+        default: 'manifests/aa_targets.json'
+      limit:
+        description: 'Max matched files to select'
+        required: false
+        default: '5'
+        type: string
+      dry_run:
+        description: 'Dry run (list matches only)'
+        required: false
+        default: true
+        type: boolean
+      meta_timeout:
+        description: 'Metadata fetch timeout seconds'
+        required: false
+        default: '300'
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aa-torrent
+  cancel-in-progress: false
+
+jobs:
+  aa-torrent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install aria2
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq aria2
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install deps
+        run: |
+          python -m pip install -q --upgrade pip
+          python -m pip install -q huggingface_hub pypdf
+      - name: Run Anna torrent selector
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_ENDPOINT: https://huggingface.co
+        run: |
+          python -u aa_torrent_worker.py \
+            --magnet "${{ inputs.magnet }}" \
+            --manifest "${{ inputs.manifest }}" \
+            --limit "${{ inputs.limit }}" \
+            --meta-timeout "${{ inputs.meta_timeout }}" \
+            ${{ inputs.dry_run && '--dry-run' || '' }}

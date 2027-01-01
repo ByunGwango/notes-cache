@@ -1,0 +1,171 @@
+{
+ "batch": "vomedia_image_batch9",
+ "year_filter": 1976,
+ "categories": [
+  {
+   "category": "Category:Old maps of Anhui",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Fujian",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Gansu",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Guangdong",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Guangxi",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Guizhou",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Hainan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Hebei",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Heilongjiang",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Henan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Hubei",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Hunan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Jiangsu",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Jiangxi",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Jilin",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Liaoning",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Inner Mongolia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Ningxia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Qinghai",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Shaanxi",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Shandong",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Shanxi",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Sichuan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Tianjin",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Tibet",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Xinjiang",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Yunnan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Zhejiang",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Taiwan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Macau",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Manchuria",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 80
+  },
+  {
+   "category": "Category:Old maps of Asia",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  }
+ ]
+}
