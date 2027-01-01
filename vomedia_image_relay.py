@@ -41,16 +41,33 @@ def safe_name(title, ext):
     name=re.sub(r'\s+',' ',name).strip(' .')
     if len(name)>100: name=name[:100].rstrip()
     return name+'.'+ext
+LAST_COMMIT_TS=0.0
 def upload_batch(api_hf,batch,msg):
+    global LAST_COMMIT_TS
     if not batch: return True,None
     ops=[CommitOperationAdd(path_in_repo=it['dst'],path_or_fileobj=it['local']) for it in batch]
     last=None
+    interval=float(os.environ.get('IMG_COMMIT_INTERVAL','180') or 0)
     for attempt in range(8):
         try:
+            if interval:
+                wait=LAST_COMMIT_TS+interval-time.time()
+                if wait>0:
+                    log('PACE_WAIT',round(wait,1),'s',msg[:40]); time.sleep(wait)
             res=api_hf.create_commit(repo_id=HF_REPO,repo_type='dataset',revision='main',operations=ops,commit_message=msg,num_threads=4)
+            LAST_COMMIT_TS=time.time()
             return True,getattr(res,'oid',str(res))
         except Exception as e:
             last=e; log('UPLOAD_RETRY',msg[:50],attempt,repr(e)[:180])
+            resp=getattr(e,'response',None); ra=None
+            try:
+                if resp is not None: ra=resp.headers.get('Retry-After') or resp.headers.get('retry-after')
+            except Exception: ra=None
+            if ra:
+                try: w=int(float(ra))+5
+                except Exception: w=120
+                w=max(15,min(w,1800))
+                log('RATE_WAIT',w,'s'); time.sleep(w); continue
             if len(batch)>1 and attempt==1:
                 mid=len(batch)//2
                 ok1,c1=upload_batch(api_hf,batch[:mid],msg+' (part1)')
