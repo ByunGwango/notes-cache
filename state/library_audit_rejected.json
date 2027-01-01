@@ -51,6 +51,7 @@
   "历史文献/重大事件/红色文献/南京路上好八连-相声独脚戏（1961）.pdf",
   "历史文献/重大事件/红色文献/技术革命花儿开-歌曲-简谱本（1960）.pdf",
   "历史文献/重大事件/红色文献/缩印百衲本二十四史-宋史-第2册（1958）.pdf",
+  "历史文献/重大事件/红色文献/速成识字补充读物-自由恋爱的故事-第3版（1953）.pdf",
   "历史文献/重大事件/赤脚医生/农村卫生改革与新型农村合作医疗工作手册-下册（2005）.pdf",
   "历史文献/重大事件/赤脚医生/年轮译丛赤脚医生与中国乡村的现代医学（2024）.pdf",
   "历史文献/重大事件/赤脚医生/赤脚医生与中国乡村的现代医学（2024）.pdf",
@@ -327,6 +328,7 @@
   "lib-E7jPR4kbLr",
   "lib-ELVK6GpX0r",
   "lib-ELVPKOAR7r",
+  "lib-ELVWawqk0r",
   "lib-ELVlKjYk7r",
   "lib-ELVv3qE2Lr",
   "lib-ELVz8xJ2Lr",
@@ -587,6 +589,7 @@
   "E7jPR4kbLr",
   "ELVK6GpX0r",
   "ELVPKOAR7r",
+  "ELVWawqk0r",
   "ELVlKjYk7r",
   "ELVv3qE2Lr",
   "ELVz8xJ2Lr",
@@ -779,7 +782,7 @@
   "y9wjoXNR7x",
   "y9wz1oOy7x"
  ],
- "time": "2027-01-01 12:57:29",
- "reason": "明显错文件/损坏：仅 2 页（封面+书目信息页），OCR 仅 53 字，缩印百衲本二十四史-宋史第2册 缺失正文",
- "commit": "8794c61e3bd71d4eeeaae84da085cb1134f5824d"
+ "time": "2027-01-02 02:47:49",
+ "reason": "auto review: explicit child/comic/noise/>2019 title exclusion",
+ "commit": "17a7c150f4652eeeedf97e7ee142d278ec2d1648"
 }
