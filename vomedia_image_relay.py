@@ -64,11 +64,14 @@ def upload_batch(api_hf,batch,msg):
             try:
                 if resp is not None: ra=resp.headers.get('Retry-After') or resp.headers.get('retry-after')
             except Exception: ra=None
-            if ra or '429' in str(e) or 'rate limit' in str(e).lower():
+            status_code=getattr(resp,'status_code',None) if resp is not None else None
+            if status_code==429 or '429 Too Many Requests' in str(e):
                 try: w=int(float(ra))+30 if ra else 3600
                 except Exception: w=3600
                 w=max(60,min(w,3900))
                 log('RATE_WAIT',w,'s'); time.sleep(w); continue
+            if 'too many files per directory' in str(e).lower():
+                log('DIR_LIMIT_ERR',msg[:80]); return False,None
             if attempt<9: time.sleep(8+min(attempt*8,50))
     if len(batch)>1:
         mid=len(batch)//2
