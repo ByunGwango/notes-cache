@@ -73,6 +73,7 @@
   "历史文献/重大事件/红色文献/英雄小八路（1960）.pdf",
   "历史文献/重大事件/红色文献/解放区的天-钢琴独奏曲（1965）.pdf",
   "历史文献/重大事件/红色文献/赛璐珞测图板和透明材料晒制黑线图的介绍（1959）.pdf",
+  "历史文献/重大事件/红色文献/越南小英雄金童（1962）.pdf",
   "历史文献/重大事件/红色文献/速成识字补充读物-自由恋爱的故事-第3版（1953）.pdf",
   "历史文献/重大事件/红色文献/阿尔巴尼亚民间故事（1962）.pdf",
   "历史文献/重大事件/红色文献/陈云栖-评剧（1958）.pdf",
@@ -571,6 +572,7 @@
   "lib-y9w16rOG0x",
   "lib-y9w1daYz0x",
   "lib-y9wPMEBvLx",
+  "lib-y9wXJKVRLx",
   "lib-y9wXvAvjLx",
   "lib-y9wjoXNR7x",
   "lib-y9wz1oOy7x"
@@ -859,11 +861,12 @@
   "y9w16rOG0x",
   "y9w1daYz0x",
   "y9wPMEBvLx",
+  "y9wXJKVRLx",
   "y9wXvAvjLx",
   "y9wjoXNR7x",
   "y9wz1oOy7x"
  ],
- "time": "2027-01-02 13:52:11",
- "reason": "library_out_of_scope_technical",
- "commit": "3dc0f5d2ad8363363b354424454e340a0caa7dd4"
+ "time": "2027-01-02 14:20:00",
+ "reason": "library_out_of_scope_children",
+ "commit": "1300d7e38c6c960d2d3a19e30aeffd71eb829441"
 }
