@@ -1,0 +1,2806 @@
+{
+ "batch": "vomedia_image_bulk20k_wave2b_s2",
+ "year_filter": 1976,
+ "categories": [
+  {
+   "category": "Category:Deutsche Tibet-Expedition Ernst Schäfer",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Hong Kong 1967 riots",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Black and white photographs of China in the 1900s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Qing Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Wujing Zongyao",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:Historical images of people of Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:写真週報",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:Chinese-language maps",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Chinese-language maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Jinshi of the Qing Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Files from Wellcome Images (Historical images of Hong Kong)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:AMS China 250k map series in Harvard Map Collection",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Photographs of Hong Kong by John Thomson",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:World War II anti-Japanese propaganda posters from the United States",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 400
+  },
+  {
+   "category": "Category:History of the People's Republic of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Six Dynasties",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:亜東印画輯 第06冊",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:亜東印画輯 第11冊",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:亜東印画輯 第05冊",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:亜東印画輯 第07冊",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:亜東印画輯 第08冊",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:167 cartes postales de Formose, don Tanaut en 1907 - btv1b53194856f",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Huolongjing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:Liangzhu culture",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Hand-colored photographs of Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Portrait paintings of the Qing Dynasty",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 400
+  },
+  {
+   "category": "Category:Chinese calligraphy of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:亜細亜大観 第04冊",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:Bai Mei Xin Yong Tu Zhuan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:亜細亜大観 第12冊",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:亜細亜大観 第07冊",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:亜細亜大観 第02冊",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:亜細亜大観 第15冊",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:Black and white photographs of Beijing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:French-language maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Maps of ethnic groups in China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:First session of the National Assembly",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:亜細亜大観 第09冊",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:Chiang Kai-shek",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Details of old maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Song Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Military people of the Qing Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Yangshao culture",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:亜細亜大観 第16冊",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 500
+  },
+  {
+   "category": "Category:Ming Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Photographs of Tibet by McKay Savage",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Maps of Taiwan under Japanese rule",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Maps of the Korean War",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Historical images of Central and Western District",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Hongshan culture",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:National Revolutionary Army",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:20th-century photographs of Datong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Postcards of Taichung",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Children in the Korean War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1938 photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Photographs of the Korean War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Korean War veterans",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:OpenStreetMap maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Taiwan Nichi Nichi Shimpō",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Maps of Manchukuo",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Battle of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Xinhai Revolution",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:History of the Communist Party of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Travels in Tartary, Thibet, and China during the Years 1844–5–6",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Album of the Japan-China War 2",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Warren Smith Collection (Hong Kong)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Soviet invasion of Manchuria",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Historical images of Tsim Sha Tsui",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Wedding photography in Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Images from Gu Shengxian Xiang Zhuanlüe",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Economic maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Parades in Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Wang Shizhen (Qing dynasty)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Sui Fai Factory Estate",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Photographs of Hong Kong by Lai Afong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Chinese teaware",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Old maps of Qingdao",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Historical images of Queen's Road Central",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Guangzhou in the 1920s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Soldiers of Qing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Transport maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Maps of the China-Russia border",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Western Han Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Quality images of Beijing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Maps of Shanghai",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Black and white photographs of Nanjing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Ports of the world - Canton (1920 book)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Black and white photographs of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Inscribed stones in Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Collections of the Guangzhou National Archives",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Posters of China",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 400
+  },
+  {
+   "category": "Category:Old maps of Fuzhou",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:People of Manchukuo",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Drawings of Taiwan",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 400
+  },
+  {
+   "category": "Category:Soldiers of Tang",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Qingdao in the 1930s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1890s maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Jin Dynasty (266-420)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Photography in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Japanese occupation of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Visa maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:People of China in 1915",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Korean People's Army in the Korean War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Maps of Changsha",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Postcards of Tainan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1930 photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Hong Kong in the 1930s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Battle of Nanking",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Details of old maps of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Liangzhu Site",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1880s maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:History of education in Guangzhou",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Chinese Expeditionary Force",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Naval shore bombardment in the Korean War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Album of Hongkong Canton Macao Amoy Foochow",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Maps of the China-India border",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Historical images of trams in Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Historical images of Kowloon City District",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Second Battle of Seoul",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Sui Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Operation Thunderbolt (1951)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Queen Elizabeth II post boxes in Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:History of Jinzhou District, Dalian",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Indigenous Historical Justice and Transitional Justice Committee",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Old maps of Shenyang",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Photographs of Hong Kong by William Pryor Floyd",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Maps by the United States Army Map Service Series L991",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:History of Taipei",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Kinmen Military Headquarters of Qing Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Maps of subdivisions of the Qing Dynasty",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Souvenirs de notre tour du monde (1885)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Soong May-ling",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Old maps of Pingtung",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Old maps of Xiamen",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Women of China in the 1920s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Canadian defence of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Old maps of Suzhou",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Film posters of China",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 400
+  },
+  {
+   "category": "Category:Spring and Autumn Period, Warring States Period in Handan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Chiang Wei-shui",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Sculptures of Chinese Expeditionary Force",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Wanted posters of China",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 400
+  },
+  {
+   "category": "Category:Mean wind speed maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Battle of Weihaiwei",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Maps of the Warlord Era",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Maps of the Bhutan-China border",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:International relations of the Qing Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Historical photographs of Beijing Guozijian",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Daqing Yitong Yudi Quantu",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Chen Cheng (Kuomintang)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1907 photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1902 photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Historical images of Juyongguan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Maps of China from L’Homme et la Terre",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Politicians of the Qing Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Military aircraft in the Korean War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Captured military equipment of the Korean War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1830s maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:British Forces Overseas Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Grande carte des provinces extérieures de la Chine, comprenant la Mandechowrie la Mongolie, la Tartarie, etc - par Jean-Baptiste d'Anville - btv1b53009172g",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Maps of the People's Republic of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Old maps of Taoyuan",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Destroyed structures in Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Cavalry of the Tang dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Hong Kong in the 1910s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Manchurian plague",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Zhou Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Historical images of Sha Tin District",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:People of China in 1936",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:1920 photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Hong Kong in the 1920s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:United States Air Force in the Korean War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Old maps of provinces of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Taiwan under Republic of China rule",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Andy Warhol in Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Guangzhou in the 1910s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Battle of Inchon commemoration",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Atlas historique de la Chine - btv1b550095283",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Campus maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:1910s photographs of Shanghai",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1901 in Beijing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1810s maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Abandoned objects in Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Jinan Liberation Pavilion",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:United Nations Service Medal Korea (United States Army)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Cavalry of Qing dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Geographic history of Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Maps of the China-Tajikistan border",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Royal Australian Air Force in the Korean War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Peiligang culture",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Dawenkou culture",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Historical images of Happy Valley",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Qingdao in the 1940s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Halloween in Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Qin Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Former level crossings in Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Maps of racing circuits in China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Pu Yi in uniform",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:1929 Westlake exposition",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:History of Kinmen",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1690s maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:1910s maps of Beijing",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Historical images of Sham Shui Po District",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Siwa culture",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Black and white photographs of Macau",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Historical images of Cheung Chau",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:People of China in 1908",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Battle of Chinkiang",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Russian-language maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Chinese culture",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Postcards of rickshaws in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Boxer-Aufstand in China - Kriegskarte 1900",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Nanjing Guofang Yuan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1913 in Beijing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Hong Kong Film Archive Library",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1924 photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Love in art of Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1937 photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Korean War Peace talks",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1933 in Qinghai",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Sindberg's Album",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Fireworks in Beijing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Weather events in Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Images from Ein Tagebuch in Bildern (Guangzhou)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1930 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Parties in Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Carte du territoire de Kouang-Tchéou-Wan (1900)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Science of the Ming Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Diplomats of the Qing Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:UN Forces September 1950 counteroffensive",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:History of Taichung",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Wuchang Uprising",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Old maps of Dalian",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:1950 in Busan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Peng Yuanrui",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:China collection in the Etnografiska museet",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Postcards published by M. Sternberg & Co., Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Old Tibet",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Aviation maps of the Korean War",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Postcards of Nantou",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Japanese invasions of Korea",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1710s maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Shenehon (ship, 1952)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Mass gathering activities in Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1953 in Busan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Police Officers' Club, Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:History of Khotan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Tai Wai Public School",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Old geological maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:China - its marvel and mystery (1909)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:People of the Xinhai Revolution",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:GDP maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Radio speaker towers in Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Historical images of Ap Lei Chau",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Battle of Kapyong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Peking Electric Tramway",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Ethiopia in the Korean War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Third Battle of Seoul",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Horsemanship Competition for the Shunzhi Emperor",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Chinese People's Volunteer Army in art",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Photographic Views of Canton (Hong Kong)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Garnier Expedition",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1680s maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Sino-Soviet Treaty of Friendship, Alliance and Mutual Assistance",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Luxembourg in the Korean War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Chinese operas set in the Qing dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Xinglongwa culture",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Sanzhi Visitor Center and Gallery",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Korean War forces of France",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Chinese maps of Tibet",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Wardley House",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Penghu Reclamation Hall",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:History of Imperial China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1946 in Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Souvenirs d'un Voyage dans la Tartarie, le Thibet, et la Chine",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Maps of the Afghanistan-China border",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Earthenware figures playing liubo, Han Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Transport maps of Fujian",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Old maps of Hualien",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Historical images of Repulse Bay, Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1926 in Beijing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Paintings of Taiwan",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 400
+  },
+  {
+   "category": "Category:Handan in the War of resistance against Japan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Battle of Zhenhai",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Qingming Festival",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Maps of mainland China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Flying aces of the Korean War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1922 photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:People of China in 1939",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:History of Kashgar",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Cannons in Beijing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Women of the Qing Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:People of China in 1924",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:History of Hami City",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Built in Taiwan in 1968",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Tung Wah Smallpox Hospital",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:People of China in 1914",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Hangzhou in the 1940s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Bronze Age cultures of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:St. Matthew's Lutheran School",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:People of China in 1940",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Insolation maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Cheung Sha Wan Factory Estate",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1915 in Beijing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:People of China in 1932",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Index maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Bodo League massacre",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1914 in Beijing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Photo Album of the Police Posts in Yoshitaka County",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Macau in the 1920s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Economy of the Ming Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1936 photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:People of the Kingdom of Tungning",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Korean War: Prisoners of War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:De Christiana expeditione apud Sinas",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1930s maps of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:People of Chinese descent",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Korean War reenactments",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:China in the 1970s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1920 in Beijing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Mongol invasions of Japan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Hakka culture in Indonesia",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:20th-century black and white photographs of Jiaxing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1906 maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Republic of Korea Presidential Unit Citation",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Kwantung Army Headquarters building",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Central Plains War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1950 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Victory Medal - Korean War (Thailand)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Maps of the China-Pakistan border",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Film posters of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 400
+  },
+  {
+   "category": "Category:1962 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1901 photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Old maps of the China-Vietnam border",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Historical images of the Long Corridor",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Battle of Chapu",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1915 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Plains aborigines of Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Hong Kong Central Harbourfront Circuit circuit maps",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Built in Taiwan in 1925",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1933 events in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Women of China in the 1940s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Queen Elizabeth II Youth Centre",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:New forces in old China - an unwelcome but inevitable awakening (1904)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Fung Wah Factory Building",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1954 maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:1260s maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:The Bund in the 1900s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:People of China in 1900",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:History of Hsinchu City",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Arthur Edward Kennedy",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1917 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Sweden in the Korean War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:People executed at Caishikou",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:History of Chiayi City",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:81st Air Squadron (Imperial Japanese Army)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1908 events in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:South Africa in the Korean War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:People associated with the Siberian Intervention from China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Historical photographs of Lienchiang",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:64th Air Squadron (Imperial Japanese Army)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1907 in Beijing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Wahine (ship, 1913)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Posters of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 400
+  },
+  {
+   "category": "Category:Local history of Pinggu",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Chinese fortune telling in Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1940 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Shrines of walled villages in Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Portrait of Emperor Quang Trung by Mou Bingtai",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Manchukuo in the 1940s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:History of Nantou",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Chinese people",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Anti-Fengtian War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1936 maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:1903 maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Shenyang in the 1930s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Old maps of Chengde",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Kaifeng Women's Hospital (1913)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Historical photographs of Huzhou",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Calligraphy of the Guangxu Emperor",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:1960 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1921 in Beijing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Xia Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Postcards of New Taipei",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Military exercises of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:History of medicine in Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Former site of the Kwantung Army headquarters",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Battle of Old Baldy",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1941 in Shandong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1908 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Tourism advertising posters of China",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 400
+  },
+  {
+   "category": "Category:People of China in 1920",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:La Chine Royaume",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:History of Changhua",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Chiefs of Staff of the Kwantung Army",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1969 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1931 events in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1590s maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Postcards of Changhua",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Maps of borders of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:History of Pingtung",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Conferences in Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Archaeology in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1936 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1904 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Posters in Guangzhou",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 400
+  },
+  {
+   "category": "Category:Old maps of Jiangmen",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Man Kok Village",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Historical photographs of Wenzhou",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Events in Guangzhou",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Built in Taiwan in 1926",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1962 photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1929 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1904 events in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Sanxingdui culture",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:People of China in 1926",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Maps of Nouvel Atlas de la Chine",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:History of New Taipei",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Forts in Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Cannons in Macau",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:19th-century documents of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1939 in Dongping County",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1907 maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Strikes in Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Philippines in the Korean War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Men of China in the 1910s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:King George V post boxes in Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Hangzhou in the 1920s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Death in Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:April 1938 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1943 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1911 in Shandong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Videos of 1955 from China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Photography shops in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:New 36th Division (National Revolutionary Army)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Lee Eung-jun (general born 1890)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Historical images of New Taipei",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Easter in Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Beijing ePrix",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1952 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1924 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1580s maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Victoria Barracks, Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Photographers from Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Navies in the Korean War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Land reclamation in Hong Kong in the 20th century",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Historical images of Hsinchu County",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Earth hour in Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Battle of Chongju (1950)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1948 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1924 in transport in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Zhejiang in the 1940s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Wuxi in the 1910s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Tianjin in the 18th century",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Shandong in the 1910s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Relations of China and the United States in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:People of the New Guangxi clique",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:National Sports Day in Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Maps of the Japanese Invasion of Taiwan (1895)",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Language-neutral maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Hong Kong in the 18th century",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:History of Beijing by period",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Historical images of Hualien",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Fuzhou in the 1910s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:December 1938 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Built in Taiwan in 1927",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Beijing FUN",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:20th-century photographs of Shaanxi",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1951 photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1940s advertisements in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1928 in Jiangsu",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1917 in Shanghai",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1905 maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:1600s maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Wang Jie (Qing dynasty)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Taiyuan in Second Sino-Japanese War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:San Po Kong Factory Estate",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Poverty maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:People of China in 1911",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Moscow Sun Yat-sen University",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Mao Yichang",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Japanese prisoners of war of World War II in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:History of Yunlin",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Historical images of people of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Harbin in the 1930s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Fireworks events in Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Children of China in the 1930s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:British Hong Kong in the 20th century",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Battle of Northern Burma and Western Yunnan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1965 photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1945 in Tianjin",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1934 photographs of China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1922 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1913 in Shanghai",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1899 in Shanghai",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Zhang Xiao (photographer)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Tourism advertising posters of Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 400
+  },
+  {
+   "category": "Category:Shirotae (ship, 1906)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Republic of China calendars",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Photographs of Chongqing by Sidney D. Gamble",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Old maps of Anyang",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Metropol Cinema (Shanghai)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Li Zuopeng",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Images from Ein Tagebuch in Bildern (Shantou)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:History of Guizhou template headers",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Historical images of Ningxia",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Guangdong in the 1920s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Disasters and accidents in Shanghai",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Built in Taiwan in 1934",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Beijing-Hankou Railway Federation of Trade Unions",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Asagiri (ship, 1903)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1957 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1942 in Nanjing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1930s advertisements in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1919 maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:1908 in Tianjin",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1872 in Shanghai",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Wellington Barracks, Hong Kong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:The Revolutionary Committee of the Chinese Kuomintang",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Sepia photographs of Guangdong",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Qing poetry",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:People of China in 1948",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Nanjing in the 1850s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Mao Zedong in 1962",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:July 1938 in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:History of education in Beijing",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Historical photographs of Xuzhou",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Henan in the 1930s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Floods in Guangzhou",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Chongqing in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Built in Taiwan in 1829",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Battles involving the Qing dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:20th-century black and white photographs of Guangzhou",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1947 paintings from China",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 400
+  },
+  {
+   "category": "Category:1937 in Tianjin",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1926 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1916 paintings from China",
+   "dst_dir": "文艺作品/图片/Commons宣传画",
+   "limit": 400
+  },
+  {
+   "category": "Category:1900 in Shanghai",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1520s maps of China",
+   "dst_dir": "文艺作品/图片/Commons老地图",
+   "limit": 200
+  },
+  {
+   "category": "Category:Water Collection Well of Yilan Distillery",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:The China Press (Shanghai)",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Selected Works of Mao Zedong, Volume V",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Prisoner-of-war camps of the Korean War",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:People of China in 1947",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Nanjing in the 1840s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Mao Zedong in 1940",
+   "dst_dir": "文艺作品/图片/Commons历史照片/人物",
+   "limit": 400
+  },
+  {
+   "category": "Category:Jilin in the 1950s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:History of architecture in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Historical photographs of Taiwan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Hebei in the 1900s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:First and Second Battles of Wonju",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:Chongqing in the 1900s",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Buddhism in the Tang Dynasty",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:Battle of West Suiyuan",
+   "dst_dir": "文艺作品/图片/Commons历史照片/战争与革命",
+   "limit": 800
+  },
+  {
+   "category": "Category:1968 works in China",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1947 in Shanghai",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1936 in Tianjin",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1926 in Tianjin",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1916 in Shanghai",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  },
+  {
+   "category": "Category:1900 in Manchuria",
+   "dst_dir": "文艺作品/图片/Commons历史照片/历史影像",
+   "limit": 800
+  }
+ ]
+}
