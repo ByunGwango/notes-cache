@@ -87,8 +87,8 @@ def main():
     tmpdir=Path('/tmp/vomedia_image_relay'); tmpdir.mkdir(exist_ok=True)
     results=[]; okn=failn=skipn=0
     pending=[]; pending_bytes=0
-    BATCH_FILES=int(os.environ.get('IMG_BATCH_FILES','150'))
-    BATCH_BYTES=int(os.environ.get('IMG_BATCH_MB','2000'))*1024*1024
+    BATCH_FILES=int(os.environ.get('IMG_BATCH_FILES','100'))
+    BATCH_BYTES=int(os.environ.get('IMG_BATCH_MB','1000'))*1024*1024
     existing_names=set()
     try:
         for y in api_hf.list_repo_tree(repo_id=HF_REPO,repo_type='dataset',path_in_repo='文艺作品/图片',recursive=True):
@@ -234,6 +234,13 @@ def main():
                 good=(head[:2]==b'\xff\xd8') or (head[:8]==b'\x89PNG\r\n\x1a\n')
                 if not good: raise RuntimeError('bad image header %r'%head)
                 if total<10000: raise RuntimeError('too small %d'%total)
+                bn=os.path.basename(dst).lower()
+                if bn in existing_names:
+                    log('PEND_DUP_SKIP',it['title'][:60]); skipn+=1
+                    try: local.unlink()
+                    except Exception: pass
+                    time.sleep(0.05); continue
+                existing_names.add(bn)
                 pending.append({'title':it['title'],'dst':dst,'local':str(local),'size':total,'meta':it,'cat':cat_name})
                 pending_bytes += total
                 log('IMG_OK',it['title'][:60],round(total/1024,0),'KB',it['w'],'x',it['h'])
