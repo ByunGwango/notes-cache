@@ -59,7 +59,7 @@ def upload_batch(api_hf,batch,msg):
             LAST_COMMIT_TS=time.time()
             return True,getattr(res,'oid',str(res))
         except Exception as e:
-            last=e; log('UPLOAD_RETRY',msg[:50],attempt,repr(e)[:180])
+            last=e; log('UPLOAD_RETRY',msg[:50],attempt,repr(e)[:1200])
             resp=getattr(e,'response',None); ra=None
             try:
                 if resp is not None: ra=resp.headers.get('Retry-After') or resp.headers.get('retry-after')
@@ -93,7 +93,7 @@ def main():
     try:
         for y in api_hf.list_repo_tree(repo_id=HF_REPO,repo_type='dataset',path_in_repo='文艺作品/图片',recursive=True):
             if y.__class__.__name__=='RepoFile': existing_names.add(os.path.basename(y.path).lower())
-    except Exception as e: log('EXISTING_NAMES_WARN',repr(e)[:150])
+    except Exception as e: log('EXISTING_NAMES_WARN',repr(e)[:1200])
     log('EXISTING_NAMES',len(existing_names))
     def flush_pending(reason):
         nonlocal pending,pending_bytes,okn,failn,existing_names
@@ -112,7 +112,7 @@ def main():
                     for i in range(0,len(b),40):
                         for vi in api_hf.get_paths_info(repo_id=HF_REPO,paths=[x['dst'] for x in b[i:i+40]],repo_type='dataset'):
                             szmap[vi.path]=getattr(vi,'size',None)
-                except Exception as e: log('POSTCHECK_WARN',repr(e)[:120])
+                except Exception as e: log('POSTCHECK_WARN',repr(e)[:600])
                 for x in b:
                     rsize=szmap.get(x['dst'])
                     results.append({'title':x['title'],'dst':x['dst'],'status':'uploaded','commit':oid,'remote_size':rsize,'size':x['size'],'category':x['cat'],'source':x['meta']})
@@ -193,7 +193,7 @@ def main():
             dsts=[it['_dst'] for it in chosen]
             for i in range(0,len(dsts),40):
                 for x in api_hf.get_paths_info(repo_id=HF_REPO,paths=dsts[i:i+40],repo_type='dataset'): existing.add(x.path)
-        except Exception as e: log('PRECHECK_WARN',repr(e)[:150])
+        except Exception as e: log('PRECHECK_WARN',repr(e)[:1200])
         new_chosen=[]
         for it in chosen:
             bn=os.path.basename(it['_dst']).lower()
@@ -240,7 +240,7 @@ def main():
                 if len(pending)>=BATCH_FILES or pending_bytes>=BATCH_BYTES:
                     flush_pending('cross-category batch')
             except Exception as e:
-                log('IMG_FAIL',it['title'][:80],repr(e)[:150]); failn+=1
+                log('IMG_FAIL',it['title'][:80],repr(e)[:1200]); failn+=1
                 results.append({'title':it['title'],'dst':dst,'status':'error','error':repr(e)[:200]})
                 try: local.unlink()
                 except Exception: pass
