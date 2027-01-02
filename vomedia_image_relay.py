@@ -48,8 +48,8 @@ def upload_batch(api_hf,batch,msg):
     if not batch: return True,None
     ops=[CommitOperationAdd(path_in_repo=it['dst'],path_or_fileobj=it['local']) for it in batch]
     last=None
-    interval=float(os.environ.get('IMG_COMMIT_INTERVAL','180') or 0)
-    for attempt in range(10):
+    interval=float(os.environ.get('IMG_COMMIT_INTERVAL','90') or 0)
+    for attempt in range(5):
         try:
             if interval:
                 wait=LAST_COMMIT_TS+interval-time.time()
@@ -64,10 +64,10 @@ def upload_batch(api_hf,batch,msg):
             try:
                 if resp is not None: ra=resp.headers.get('Retry-After') or resp.headers.get('retry-after')
             except Exception: ra=None
-            if ra:
-                try: w=int(float(ra))+5
-                except Exception: w=120
-                w=max(15,min(w,900))
+            if ra or '429' in str(e) or 'rate limit' in str(e).lower():
+                try: w=int(float(ra))+30 if ra else 3600
+                except Exception: w=3600
+                w=max(60,min(w,3900))
                 log('RATE_WAIT',w,'s'); time.sleep(w); continue
             if attempt<9: time.sleep(8+min(attempt*8,50))
     if len(batch)>1:
@@ -87,8 +87,8 @@ def main():
     tmpdir=Path('/tmp/vomedia_image_relay'); tmpdir.mkdir(exist_ok=True)
     results=[]; okn=failn=skipn=0
     pending=[]; pending_bytes=0
-    BATCH_FILES=int(os.environ.get('IMG_BATCH_FILES','100'))
-    BATCH_BYTES=int(os.environ.get('IMG_BATCH_MB','1000'))*1024*1024
+    BATCH_FILES=int(os.environ.get('IMG_BATCH_FILES','500'))
+    BATCH_BYTES=int(os.environ.get('IMG_BATCH_MB','3000'))*1024*1024
     existing_names=set()
     try:
         for y in api_hf.list_repo_tree(repo_id=HF_REPO,repo_type='dataset',path_in_repo='文艺作品/图片',recursive=True):
