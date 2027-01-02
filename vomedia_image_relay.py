@@ -21,7 +21,7 @@ cultural\ revolution|great\ leap\ forward|land\ reform|people's\ commune|
 propaganda|poster|woodcut|caricature|boxer|taiping|opium|treaty|legation|consul|missionar|
 portraits?\ of|people\ of\ the\ qing|politicians\ of\ the\ republic|members\ of\ the\ .*\ plenary|
 mao\ zedong|zhou\ enlai|liu\ shaoqi|lin\ biao|jiang\ qing|peng\ dehuai|zhu\ de|deng\ xiaoping|song\ qingling|sun\ yat|chiang\ kai-shek|yuan\ shikai|pu\ yi|
-photographs?\ from\ the\ .*\ collection|album\ de|carte\ du|china\ in\ the\ (?:18|19)\d0s
+photographs?\ from\ the\ .*\ collection|album\ de|carte\ du|china\ in\ the\ (?:18|19)\d0s|亜東印画|亜細亜大観|写真週報|george\ ernest\ morrison|wujing|huolongjing|old\ summer\ palace|mukden|清代學者象傳|百美新詠|bai\ mei\ xin\ yong|yun\ ch.?i?ho|illustrations\ in\ chinese|six\ dynasties
 )''')
 
 def api(params):
@@ -42,13 +42,14 @@ def safe_name(title, ext):
     if len(name)>100: name=name[:100].rstrip()
     return name+'.'+ext
 LAST_COMMIT_TS=0.0
+LAST_COMMIT_TS=0.0
 def upload_batch(api_hf,batch,msg):
     global LAST_COMMIT_TS
     if not batch: return True,None
     ops=[CommitOperationAdd(path_in_repo=it['dst'],path_or_fileobj=it['local']) for it in batch]
     last=None
     interval=float(os.environ.get('IMG_COMMIT_INTERVAL','180') or 0)
-    for attempt in range(8):
+    for attempt in range(10):
         try:
             if interval:
                 wait=LAST_COMMIT_TS+interval-time.time()
@@ -66,15 +67,16 @@ def upload_batch(api_hf,batch,msg):
             if ra:
                 try: w=int(float(ra))+5
                 except Exception: w=120
-                w=max(15,min(w,1800))
+                w=max(15,min(w,900))
                 log('RATE_WAIT',w,'s'); time.sleep(w); continue
-            if len(batch)>1 and attempt==1:
-                mid=len(batch)//2
-                ok1,c1=upload_batch(api_hf,batch[:mid],msg+' (part1)')
-                ok2,c2=upload_batch(api_hf,batch[mid:],msg+' (part2)')
-                return (ok1 and ok2),(c2 or c1)
-            if attempt<7: time.sleep(4+3*attempt+random.random()*2)
+            if attempt<9: time.sleep(8+min(attempt*8,50))
+    if len(batch)>1:
+        mid=len(batch)//2
+        ok1,c1=upload_batch(api_hf,batch[:mid],msg+' (part1)')
+        ok2,c2=upload_batch(api_hf,batch[mid:],msg+' (part2)')
+        return (ok1 and ok2),(c2 or c1)
     log('UPLOAD_FAIL',msg,repr(last)[:180]); return False,None
+
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument('--manifest',required=True); ap.add_argument('--shard-index',type=int,default=0); ap.add_argument('--shard-count',type=int,default=1); ap.add_argument('--limit',type=int,default=0); ap.add_argument('--max-files',type=int,default=int(os.environ.get('IMG_MAX_FILES','0') or 0))
     args=ap.parse_args()
@@ -203,7 +205,6 @@ def main():
             rem=max(0,args.max_files-okn-len(pending))
             if len(chosen)>rem: chosen=chosen[:rem]
         log('CHOSEN',len(chosen),'skip_existing',len(existing))
-        ready=[]
         for idx,it in enumerate(chosen,1):
             ext='jpg' if it['mime']=='image/jpeg' else 'png'
             fn=safe_name(it['title'],ext); dst=it['_dst']
@@ -233,20 +234,19 @@ def main():
                 good=(head[:2]==b'\xff\xd8') or (head[:8]==b'\x89PNG\r\n\x1a\n')
                 if not good: raise RuntimeError('bad image header %r'%head)
                 if total<10000: raise RuntimeError('too small %d'%total)
-                ready.append({'title':it['title'],'dst':dst,'local':str(local),'size':total,'meta':it,'cat':cat_name})
+                pending.append({'title':it['title'],'dst':dst,'local':str(local),'size':total,'meta':it,'cat':cat_name})
+                pending_bytes += total
                 log('IMG_OK',it['title'][:60],round(total/1024,0),'KB',it['w'],'x',it['h'])
+                if len(pending)>=BATCH_FILES or pending_bytes>=BATCH_BYTES:
+                    flush_pending('cross-category batch')
             except Exception as e:
                 log('IMG_FAIL',it['title'][:80],repr(e)[:150]); failn+=1
                 results.append({'title':it['title'],'dst':dst,'status':'error','error':repr(e)[:200]})
                 try: local.unlink()
                 except Exception: pass
             time.sleep(0.05)
-        # accumulate across categories and flush in larger cross-category commits
-        if ready:
-            pending.extend(ready)
-            pending_bytes += sum(x['size'] for x in ready)
-        if len(pending)>=BATCH_FILES or pending_bytes>=BATCH_BYTES:
-            flush_pending('cross-category batch')
+            if args.max_files and okn+len(pending)>=args.max_files:
+                flush_pending('target batch'); break
     flush_pending('tail batch')
     summary={'repo':HF_REPO,'ok':okn,'fail':failn,'results':results,'time':time.strftime('%Y-%m-%d %H:%M:%S')}
     print('IMAGE_RELAY_SUMMARY='+json.dumps(summary,ensure_ascii=False,separators=(',',':')))
