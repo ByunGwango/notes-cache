@@ -50,7 +50,9 @@
   "历史文献/重大事件/抗美援朝/迟到的勋章2020年度中国好书获奖作品中国作家协会重点扶持作品一部精彩可读感人至深的军事题材报告文学主要讲述抗美援朝著名战斗.epub",
   "历史文献/重大事件/红色文献/列宁和修炉匠（1959）.pdf",
   "历史文献/重大事件/红色文献/南京路上好八连-相声独脚戏（1961）.pdf",
+  "历史文献/重大事件/红色文献/各国共产主义政党文丛-印度共产党第六次代表大会文件-1961年4月7日16日（1962）.pdf",
   "历史文献/重大事件/红色文献/和农村青年谈谈恋爱婚姻问题（1955）.pdf",
+  "历史文献/重大事件/红色文献/地主发家的秘密（1965）.pdf",
   "历史文献/重大事件/红色文献/工人书选（1953）.pdf",
   "历史文献/重大事件/红色文献/技术革命花儿开-歌曲-简谱本（1960）.pdf",
   "历史文献/重大事件/红色文献/朱德同志的故事和传说（1958）.pdf",
@@ -287,6 +289,7 @@
   "lib-2Ld64QMo7B",
   "lib-2LdExXmN0B",
   "lib-2LdXWglkLB",
+  "lib-2Ldd1XKoLB",
   "lib-2Lddar1NLB",
   "lib-2LdpbyjlLB",
   "lib-2Ldq5lal0B",
@@ -415,6 +418,7 @@
   "lib-V0NVjZ1w0W",
   "lib-V0Nkgk3W7W",
   "lib-W7D2EE2oLm",
+  "lib-W7D8ZRgG7m",
   "lib-W7D8zEwn7m",
   "lib-W7DOg8wo0m",
   "lib-W7DarbDo9m",
@@ -562,6 +566,7 @@
   "2Ld64QMo7B",
   "2LdExXmN0B",
   "2LdXWglkLB",
+  "2Ldd1XKoLB",
   "2Lddar1NLB",
   "2LdpbyjlLB",
   "2Ldq5lal0B",
@@ -690,6 +695,7 @@
   "V0NVjZ1w0W",
   "V0Nkgk3W7W",
   "W7D2EE2oLm",
+  "W7D8ZRgG7m",
   "W7D8zEwn7m",
   "W7DOg8wo0m",
   "W7DarbDo9m",
@@ -824,7 +830,7 @@
   "y9wjoXNR7x",
   "y9wz1oOy7x"
  ],
- "time": "2027-01-02 08:45:56",
- "reason": "MLMRL-Library 口径删除：明确少儿低幼插图读物（少年儿童出版社彩色插图儿童诗画册）",
- "commit": "65c98182ae03874013fe17edbc8c0ee44fc70e34"
+ "time": "2027-01-02 09:15:32",
+ "reason": "MLMRL-Library复核：损坏空文件 / 少儿连环画（不符合专题库口径）",
+ "commit": "93af97906c7a16b8338e4645ebed9e339c541f2f"
 }
