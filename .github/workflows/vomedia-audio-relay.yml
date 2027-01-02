@@ -26,6 +26,11 @@ on:
         required: false
         default: false
         type: boolean
+      max_files:
+        description: 'Max uploaded files per shard (0=unlimited)'
+        required: false
+        default: '0'
+        type: string
 permissions:
   contents: read
 jobs:
@@ -36,7 +41,7 @@ jobs:
       matrix:
         shard: ${{ fromJSON(inputs.shard_list) }}
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -49,4 +54,5 @@ jobs:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           HF_REPO: VoiceOfML/VOMEDIA
           DRY_RUN: ${{ inputs.dry_run }}
+          AUDIO_MAX_FILES: ${{ inputs.max_files }}
         run: python -u vomedia_audio_relay.py --manifest "${{ inputs.manifest }}" --limit "${{ inputs.limit }}" --shard-index "${{ matrix.shard }}" --shard-count "${{ inputs.shard_count }}"
